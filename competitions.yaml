@@ -1,0 +1,57 @@
+# Football calendar feeds
+# -----------------------
+# Each entry below becomes its own calendar (and so its own colour).
+# To add a competition (e.g. the Euros or World Cup), copy a block,
+# change the details, and save. The feeds rebuild automatically.
+#
+# sky_slug  = the last part of Sky Sports' "Sync to calendar" link, e.g.
+#             https://www.skysports.com/calendars/football/fixtures/competitions/<sky_slug>
+# colour    = hex colour suggested to Apple Calendar (you can still change it in the app)
+# rules     = optional filters:
+#   from_top_flight_entry: true    -> hide rounds played before Premier League clubs join
+#   exclude_months: [7, 8]         -> drop matches in these months (e.g. summer qualifiers)
+#   only_teams: ["Arsenal", ...]   -> keep only matches involving these teams
+
+# The Premier League feed is also used to work out which clubs are
+# currently in the Premier League (it updates itself each season).
+top_flight_source: premier-league
+
+# Days before the first Premier League club's tie that still count as the
+# same round (covers rounds spread over Friday to Monday).
+round_lead_days: 4
+
+competitions:
+  - id: premier-league
+    name: Premier League
+    sky_slug: premier-league
+    colour: "#7B2CBF"   # purple
+
+  - id: champions-league
+    name: Champions League
+    sky_slug: uefa-champions-league
+    colour: "#CA8A04"   # yellow
+    rules:
+      exclude_months: [6, 7, 8]   # qualifiers and play-off round
+
+  - id: fa-cup
+    name: FA Cup
+    sky_slug: the-fa-cup
+    colour: "#EA580C"   # orange
+    rules:
+      from_top_flight_entry: true   # third round onwards
+
+  - id: league-cup
+    name: League Cup
+    sky_slug: carabao-cup
+    colour: "#15803D"   # green
+    rules:
+      from_top_flight_entry: true
+
+  # Example for later - remove the leading "# " from each line to switch on,
+  # and check the slug on Sky's fixtures page for that tournament first:
+  # - id: euro-2028
+  #   name: Euro 2028
+  #   sky_slug: euro-2028
+  #   colour: "#DB2777"   # pink
+  #   rules:
+  #     exclude_months: [3, 9, 10, 11]   # qualifiers, if Sky mixes them in
