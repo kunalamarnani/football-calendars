@@ -1,0 +1,4426 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//football-calendars//filtered from Sky Sports//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Premier League
+X-WR-CALDESC:Premier League fixtures (filtered from Sky Sports)
+X-APPLE-CALENDAR-COLOR:#7B2CBF
+X-PUBLISHED-TTL:PT3H
+REFRESH-INTERVAL;VALUE=DURATION:PT3H
+BEGIN:VEVENT
+UID:3a8777c80113c531efe6c1b83f4e31d5@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260821T190000Z
+DTEND:20260821T210000Z
+SUMMARY:Arsenal v Coventry City
+LOCATION:Emirates Stadium
+DESCRIPTION:Arsenal v Coventry City - Emirates Stadium - Premier League - 
+ Live on Sky Sports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:59a3d53e873305af2316eac081d216e6@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260822T113000Z
+DTEND:20260822T133000Z
+SUMMARY:Hull City v Manchester United
+LOCATION:MKM Stadium
+DESCRIPTION:Hull City v Manchester United - MKM Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:34c3276f4dbf27ba4ce7bfafcdec9a59@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260822T140000Z
+DTEND:20260822T160000Z
+SUMMARY:Everton v Crystal Palace
+LOCATION:Hill Dickinson Stadium
+DESCRIPTION:Everton v Crystal Palace - Hill Dickinson Stadium - Premier Le
+ ague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8c10698bbf3917765c48bb2820702c62@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260822T140000Z
+DTEND:20260822T160000Z
+SUMMARY:Ipswich Town v Sunderland
+LOCATION:Portman Road
+DESCRIPTION:Ipswich Town v Sunderland - Portman Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:42e7ab350d465bd494af6dbdc39e968e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260822T140000Z
+DTEND:20260822T160000Z
+SUMMARY:Nottingham Forest v Leeds United
+LOCATION:The City Ground
+DESCRIPTION:Nottingham Forest v Leeds United - The City Ground - Premier L
+ eague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c72a20ae3e48f170011f046076b1ba78@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260822T163000Z
+DTEND:20260822T183000Z
+SUMMARY:Brentford v Tottenham Hotspur
+LOCATION:Gtech Community Stadium
+DESCRIPTION:Brentford v Tottenham Hotspur - Gtech Community Stadium - Prem
+ ier League - Live on Sky Sports Premier League and Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:603028bf75e9b0a77ff3df025d3d5306@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260823T130000Z
+DTEND:20260823T150000Z
+SUMMARY:Brighton and Hove Albion v Aston Villa
+LOCATION:Amex Stadium
+DESCRIPTION:Brighton and Hove Albion v Aston Villa - Amex Stadium - Premie
+ r League - Live on Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c92462c7f57607cc956569c2620eb4f4@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260823T130000Z
+DTEND:20260823T150000Z
+SUMMARY:Manchester City v Bournemouth
+LOCATION:Etihad Stadium
+DESCRIPTION:Manchester City v Bournemouth - Etihad Stadium - Premier Leagu
+ e - Live on Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1a9afb184ae2bd88ae2450fd2e9ee768@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260823T153000Z
+DTEND:20260823T173000Z
+SUMMARY:Newcastle United v Liverpool
+LOCATION:St James' Park\, Newcastle
+DESCRIPTION:Newcastle United v Liverpool - St James' Park and Newcastle - 
+ Premier League - Live on Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4c3db8ecd1f54e9c42f4aaf829337445@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260824T190000Z
+DTEND:20260824T210000Z
+SUMMARY:Fulham v Chelsea
+LOCATION:Craven Cottage
+DESCRIPTION:Fulham v Chelsea - Craven Cottage - Premier League - Live on S
+ ky Sports Premier League and Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9b6e92fbb53db6740b035d14d3cc2a8e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260828T190000Z
+DTEND:20260828T210000Z
+SUMMARY:Crystal Palace v Manchester City
+LOCATION:Selhurst Park
+DESCRIPTION:Crystal Palace v Manchester City - Selhurst Park - Premier Lea
+ gue - Live on Sky Sports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3d6d2b742ad3c8826b0b8b2813a1f499@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260829T113000Z
+DTEND:20260829T133000Z
+SUMMARY:Liverpool v Nottingham Forest
+LOCATION:Anfield
+DESCRIPTION:Liverpool v Nottingham Forest - Anfield - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a00d3e8438d1ea384f7d22b530d36f4a@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260829T140000Z
+DTEND:20260829T160000Z
+SUMMARY:Bournemouth v Everton
+LOCATION:Vitality Stadium
+DESCRIPTION:Bournemouth v Everton - Vitality Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:de74b38b2ca21a8b90651549f4a84bee@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260829T140000Z
+DTEND:20260829T160000Z
+SUMMARY:Coventry City v Hull City
+LOCATION:The Coventry Building Society Arena
+DESCRIPTION:Coventry City v Hull City - The Coventry Building Society Aren
+ a - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:302f93a543cd557eb07145cfbf3c5bd7@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260829T163000Z
+DTEND:20260829T183000Z
+SUMMARY:Tottenham Hotspur v Newcastle United
+LOCATION:Tottenham Hotspur Stadium
+DESCRIPTION:Tottenham Hotspur v Newcastle United - Tottenham Hotspur Stadi
+ um - Premier League - Live on Sky Sports Premier League and Sky Sports Mai
+ n Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7361b128ed918be588ec18e0596853db@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260830T130000Z
+DTEND:20260830T150000Z
+SUMMARY:Chelsea v Brighton and Hove Albion
+LOCATION:Stamford Bridge
+DESCRIPTION:Chelsea v Brighton and Hove Albion - Stamford Bridge - Premier
+  League - Live on Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:51debc56c7d1ed2527d85562b05b4bda@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260830T130000Z
+DTEND:20260830T150000Z
+SUMMARY:Leeds United v Brentford
+LOCATION:Elland Road
+DESCRIPTION:Leeds United v Brentford - Elland Road - Premier League - Live
+  on Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1b0dbe75cd0ac33f5ac13beec389d07b@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260830T130000Z
+DTEND:20260830T150000Z
+SUMMARY:Sunderland v Fulham
+LOCATION:Stadium of Light
+DESCRIPTION:Sunderland v Fulham - Stadium of Light - Premier League - Live
+  on Sky Sports+
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7ed13ff69c49231a5e7df99e9974c54c@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260830T153000Z
+DTEND:20260830T173000Z
+SUMMARY:Manchester United v Ipswich Town
+LOCATION:Old Trafford
+DESCRIPTION:Manchester United v Ipswich Town - Old Trafford - Premier Leag
+ ue - Live on Sky Sports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:908fe6cd215052e60c738ab0cc4725ba@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260831T190000Z
+DTEND:20260831T210000Z
+SUMMARY:Aston Villa v Arsenal
+LOCATION:Villa Park
+DESCRIPTION:Aston Villa v Arsenal - Villa Park - Premier League - Live on 
+ Sky Sports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:23160d5017ff9d711d1349f658388d8b@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260904T190000Z
+DTEND:20260904T210000Z
+SUMMARY:Ipswich Town v Liverpool
+LOCATION:Portman Road
+DESCRIPTION:Ipswich Town v Liverpool - Portman Road - Premier League - Liv
+ e on Sky Sports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:798749a53994a5f9e65a8b9c46128867@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260905T113000Z
+DTEND:20260905T133000Z
+SUMMARY:Newcastle United v Bournemouth
+LOCATION:St James' Park\, Newcastle
+DESCRIPTION:Newcastle United v Bournemouth - St James' Park\, Newcastle - 
+ Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5131255fe96c29ec0e6540c5aff9bc49@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260905T140000Z
+DTEND:20260905T160000Z
+SUMMARY:Brentford v Sunderland
+LOCATION:Gtech Community Stadium
+DESCRIPTION:Brentford v Sunderland - Gtech Community Stadium - Premier Lea
+ gue
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6c0361699b299d824904491bd272f545@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260905T140000Z
+DTEND:20260905T160000Z
+SUMMARY:Brighton and Hove Albion v Leeds United
+LOCATION:Amex Stadium
+DESCRIPTION:Brighton and Hove Albion v Leeds United - Amex Stadium - Premi
+ er League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:537a0c86025275f93944799dbc5c79a9@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260905T140000Z
+DTEND:20260905T160000Z
+SUMMARY:Fulham v Crystal Palace
+LOCATION:Craven Cottage
+DESCRIPTION:Fulham v Crystal Palace - Craven Cottage - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1e6fde01b76091e82ae13af37c7786dd@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260905T140000Z
+DTEND:20260905T160000Z
+SUMMARY:Manchester City v Coventry City
+LOCATION:Etihad Stadium
+DESCRIPTION:Manchester City v Coventry City - Etihad Stadium - Premier Lea
+ gue
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:97c1bbf6f79554669d5834ba52fd5b3f@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260905T140000Z
+DTEND:20260905T160000Z
+SUMMARY:Nottingham Forest v Tottenham Hotspur
+LOCATION:The City Ground
+DESCRIPTION:Nottingham Forest v Tottenham Hotspur - The City Ground - Prem
+ ier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:053fd969a8fa6dc6b55f0766a73853c8@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260905T163000Z
+DTEND:20260905T183000Z
+SUMMARY:Hull City v Aston Villa
+LOCATION:MKM Stadium
+DESCRIPTION:Hull City v Aston Villa - MKM Stadium - Premier League - Live 
+ on Sky Sports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1cdb74c615c6118d55e1d38292aac66e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260906T130000Z
+DTEND:20260906T150000Z
+SUMMARY:Everton v Manchester United
+LOCATION:Hill Dickinson Stadium
+DESCRIPTION:Everton v Manchester United - Hill Dickinson Stadium - Premier
+  League - Live on Sky Sports Premier League and Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b17b3aa86464fbf0fe9dcfc36462b900@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260906T153000Z
+DTEND:20260906T173000Z
+SUMMARY:Arsenal v Chelsea
+LOCATION:Emirates Stadium
+DESCRIPTION:Arsenal v Chelsea - Emirates Stadium - Premier League - Live o
+ n Sky Sports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cfff9cdf1c63ede1c6d05c9bc1af8072@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260912T140000Z
+DTEND:20260912T160000Z
+SUMMARY:Aston Villa v Nottingham Forest
+LOCATION:Villa Park
+DESCRIPTION:Aston Villa v Nottingham Forest - Villa Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c0e58b13fa97f578863c5f6e1e7014ae@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260912T140000Z
+DTEND:20260912T160000Z
+SUMMARY:Bournemouth v Brentford
+LOCATION:Vitality Stadium
+DESCRIPTION:Bournemouth v Brentford - Vitality Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:57f45f1eedd8764d6084cf56f7a04e5e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260912T140000Z
+DTEND:20260912T160000Z
+SUMMARY:Chelsea v Hull City
+LOCATION:Stamford Bridge
+DESCRIPTION:Chelsea v Hull City - Stamford Bridge - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:613644e65388c74fa26dfe15ff332c3f@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260912T140000Z
+DTEND:20260912T160000Z
+SUMMARY:Crystal Palace v Ipswich Town
+LOCATION:Selhurst Park
+DESCRIPTION:Crystal Palace v Ipswich Town - Selhurst Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1285c35fcb2a3c16404c5c977cc590fe@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260912T140000Z
+DTEND:20260912T160000Z
+SUMMARY:Liverpool v Fulham
+LOCATION:Anfield
+DESCRIPTION:Liverpool v Fulham - Anfield - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bcd3719240408b9e8e246e9f64673a5d@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260912T163000Z
+DTEND:20260912T183000Z
+SUMMARY:Tottenham Hotspur v Everton
+LOCATION:Tottenham Hotspur Stadium
+DESCRIPTION:Tottenham Hotspur v Everton - Tottenham Hotspur Stadium - Prem
+ ier League - Live on Sky Sports Premier League and Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0289b3070de3c90a58e67e00e2f4d5d1@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260912T190000Z
+DTEND:20260912T210000Z
+SUMMARY:Sunderland v Arsenal
+LOCATION:Stadium of Light
+DESCRIPTION:Sunderland v Arsenal - Stadium of Light - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5bc00bbd7e133073cd13d44ff1f30592@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260913T130000Z
+DTEND:20260913T150000Z
+SUMMARY:Coventry City v Brighton and Hove Albion
+LOCATION:The Coventry Building Society Arena
+DESCRIPTION:Coventry City v Brighton and Hove Albion - The Coventry Buildi
+ ng Society Arena - Premier League - Live on Sky Sports Main Event and Sky 
+ Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0d53d724434ec720593aa0c5d887304f@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260913T153000Z
+DTEND:20260913T173000Z
+SUMMARY:Manchester United v Manchester City
+LOCATION:Old Trafford
+DESCRIPTION:Manchester United v Manchester City - Old Trafford - Premier L
+ eague - Live on Sky Sports Premier League and Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4c140d1a3c7ba367239719b59bb948cf@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260914T190000Z
+DTEND:20260914T210000Z
+SUMMARY:Leeds United v Newcastle United
+LOCATION:Elland Road
+DESCRIPTION:Leeds United v Newcastle United - Elland Road - Premier League
+  - Live on Sky Sports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a4a314657c7a7cf2e3d252ce4ceaf5f6@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260918T190000Z
+DTEND:20260918T210000Z
+SUMMARY:Brentford v Chelsea
+LOCATION:Gtech Community Stadium
+DESCRIPTION:Brentford v Chelsea - Gtech Community Stadium - Premier League
+  - Live on Sky Sports Premier League and Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0d634e384ab34592834616e7eddc4a04@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260919T113000Z
+DTEND:20260919T133000Z
+SUMMARY:Tottenham Hotspur v Aston Villa
+LOCATION:Tottenham Hotspur Stadium
+DESCRIPTION:Tottenham Hotspur v Aston Villa - Tottenham Hotspur Stadium - 
+ Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8cf0e4661d5ba1461c0885f993cd7b9a@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260919T140000Z
+DTEND:20260919T160000Z
+SUMMARY:Brighton and Hove Albion v Arsenal
+LOCATION:Amex Stadium
+DESCRIPTION:Brighton and Hove Albion v Arsenal - Amex Stadium - Premier Le
+ ague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c79d51890e1805e00c1da4be9deaa1c8@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260919T140000Z
+DTEND:20260919T160000Z
+SUMMARY:Everton v Ipswich Town
+LOCATION:Hill Dickinson Stadium
+DESCRIPTION:Everton v Ipswich Town - Hill Dickinson Stadium - Premier Leag
+ ue
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:672b0b91872b5964d2ec1eabf95a8a86@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260919T140000Z
+DTEND:20260919T160000Z
+SUMMARY:Newcastle United v Hull City
+LOCATION:St James' Park\, Newcastle
+DESCRIPTION:Newcastle United v Hull City - St James' Park\, Newcastle - Pr
+ emier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:72ffe9faa0cf4f915f0831d3b77207fa@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260919T163000Z
+DTEND:20260919T183000Z
+SUMMARY:Nottingham Forest v Coventry City
+LOCATION:The City Ground
+DESCRIPTION:Nottingham Forest v Coventry City - The City Ground - Premier 
+ League - Live on Sky Sports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3feaade0dfa659977dad73a80419fa6b@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260920T130000Z
+DTEND:20260920T150000Z
+SUMMARY:Bournemouth v Liverpool
+LOCATION:Vitality Stadium
+DESCRIPTION:Bournemouth v Liverpool - Vitality Stadium - Premier League - 
+ Live on Sky Sports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a9bb768b0e7f4bfe42ee55b4751c7e6e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260920T130000Z
+DTEND:20260920T150000Z
+SUMMARY:Leeds United v Crystal Palace
+LOCATION:Elland Road
+DESCRIPTION:Leeds United v Crystal Palace - Elland Road - Premier League -
+  Live on Sky Sports Tennis
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:780d3081917c1a07645ed9526a959380@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260920T130000Z
+DTEND:20260920T150000Z
+SUMMARY:Manchester City v Sunderland
+LOCATION:Etihad Stadium
+DESCRIPTION:Manchester City v Sunderland - Etihad Stadium - Premier League
+  - Live on Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:04aedd35981bb23136a3aa2bf01b1b44@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20260920T153000Z
+DTEND:20260920T173000Z
+SUMMARY:Fulham v Manchester United
+LOCATION:Craven Cottage
+DESCRIPTION:Fulham v Manchester United - Craven Cottage - Premier League -
+  Live on Sky Sports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b0b1ffac2c047539083e2113d8f20759@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261010T113000Z
+DTEND:20261010T133000Z
+SUMMARY:Arsenal v Leeds United
+LOCATION:Emirates Stadium
+DESCRIPTION:Arsenal v Leeds United - Emirates Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cacbc94886bd2a480b04198f7a812b39@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261010T140000Z
+DTEND:20261010T160000Z
+SUMMARY:Aston Villa v Brentford
+LOCATION:Villa Park
+DESCRIPTION:Aston Villa v Brentford - Villa Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5ccd226f9b9b576121438fb435959082@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261010T140000Z
+DTEND:20261010T160000Z
+SUMMARY:Chelsea v Bournemouth
+LOCATION:Stamford Bridge
+DESCRIPTION:Chelsea v Bournemouth - Stamford Bridge - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9b23db1cdf48e5a3b8bff06bd49ddc20@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261010T140000Z
+DTEND:20261010T160000Z
+SUMMARY:Ipswich Town v Fulham
+LOCATION:Portman Road
+DESCRIPTION:Ipswich Town v Fulham - Portman Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c82d6713b301ef8555fa13bde285f8cd@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261010T140000Z
+DTEND:20261010T160000Z
+SUMMARY:Sunderland v Brighton and Hove Albion
+LOCATION:Stadium of Light
+DESCRIPTION:Sunderland v Brighton and Hove Albion - Stadium of Light - Pre
+ mier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2f83add32e820492e3ce8d2f76ab908d@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261010T163000Z
+DTEND:20261010T183000Z
+SUMMARY:Manchester United v Tottenham Hotspur
+LOCATION:Old Trafford
+DESCRIPTION:Manchester United v Tottenham Hotspur - Old Trafford - Premier
+  League - Live on Sky Sports Premier League HD and Sky Sports Main Event H
+ D
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0dd401eebf79340779a8f51d2193ad49@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261011T130000Z
+DTEND:20261011T150000Z
+SUMMARY:Crystal Palace v Nottingham Forest
+LOCATION:Selhurst Park
+DESCRIPTION:Crystal Palace v Nottingham Forest - Selhurst Park - Premier L
+ eague - Live on Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:009e3a0db8e5d2c63736ee0e58fef238@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261011T130000Z
+DTEND:20261011T150000Z
+SUMMARY:Hull City v Everton
+LOCATION:MKM Stadium
+DESCRIPTION:Hull City v Everton - MKM Stadium - Premier League - Live on S
+ ky Sports Premier League HD
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:526271d8c74c708d6d9f68a57506d036@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261011T153000Z
+DTEND:20261011T173000Z
+SUMMARY:Liverpool v Manchester City
+LOCATION:Anfield
+DESCRIPTION:Liverpool v Manchester City - Anfield - Premier League - Live 
+ on Sky Sports Premier League HD and Sky Sports Main Event HD
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7314ffe823243def8301411ace4df315@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261012T190000Z
+DTEND:20261012T210000Z
+SUMMARY:Coventry City v Newcastle United
+LOCATION:The Coventry Building Society Arena
+DESCRIPTION:Coventry City v Newcastle United - The Coventry Building Socie
+ ty Arena - Premier League - Live on Sky Sports Premier League HD and Sky S
+ ports Main Event HD
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e99ba444a5bcbf9756748563079f06c2@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261017T113000Z
+DTEND:20261017T133000Z
+SUMMARY:Everton v Chelsea
+LOCATION:Hill Dickinson Stadium
+DESCRIPTION:Everton v Chelsea - Hill Dickinson Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:17564d8fb30bff7aa9866a90cb62ff83@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261017T140000Z
+DTEND:20261017T160000Z
+SUMMARY:Brentford v Liverpool
+LOCATION:Gtech Community Stadium
+DESCRIPTION:Brentford v Liverpool - Gtech Community Stadium - Premier Leag
+ ue
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:56090d92682e3ff68865bf30fae557c2@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261017T140000Z
+DTEND:20261017T160000Z
+SUMMARY:Fulham v Hull City
+LOCATION:Craven Cottage
+DESCRIPTION:Fulham v Hull City - Craven Cottage - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:60894f35b6f3aed31ac658e1501c7adf@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261017T140000Z
+DTEND:20261017T160000Z
+SUMMARY:Manchester City v Ipswich Town
+LOCATION:Etihad Stadium
+DESCRIPTION:Manchester City v Ipswich Town - Etihad Stadium - Premier Leag
+ ue
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9bde11d549250f428e0111a3022f8a2e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261017T163000Z
+DTEND:20261017T183000Z
+SUMMARY:Newcastle United v Aston Villa
+LOCATION:St James' Park\, Newcastle
+DESCRIPTION:Newcastle United v Aston Villa - St James' Park\, Newcastle - 
+ Premier League - Live on Sky Sports Main Event and Sky Sports Premier Leag
+ ue
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:becaa55b8b9d4badd62e23ea98bc2410@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261018T130000Z
+DTEND:20261018T150000Z
+SUMMARY:Bournemouth v Sunderland
+LOCATION:Vitality Stadium
+DESCRIPTION:Bournemouth v Sunderland - Vitality Stadium - Premier League -
+  Live on Sky Sports+ HD
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a580bfbadc45877477b39f9614c8a94f@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261018T130000Z
+DTEND:20261018T150000Z
+SUMMARY:Brighton and Hove Albion v Crystal Palace
+LOCATION:Amex Stadium
+DESCRIPTION:Brighton and Hove Albion v Crystal Palace - Amex Stadium - Pre
+ mier League - Live on Sky Sports Premier League HD
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:39d5e7625b287a035a7914053e0ecc58@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261018T130000Z
+DTEND:20261018T150000Z
+SUMMARY:Leeds United v Manchester United
+LOCATION:Elland Road
+DESCRIPTION:Leeds United v Manchester United - Elland Road - Premier Leagu
+ e - Live on Sky Sports Main Event HD
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f66891c9e966a9dbbcc0faa2a751c958@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261018T153000Z
+DTEND:20261018T173000Z
+SUMMARY:Nottingham Forest v Arsenal
+LOCATION:The City Ground
+DESCRIPTION:Nottingham Forest v Arsenal - The City Ground - Premier League
+  - Live on Sky Sports Football HD
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:83b98031d3c88202e8cda026be1e58f8@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261019T190000Z
+DTEND:20261019T210000Z
+SUMMARY:Tottenham Hotspur v Coventry City
+LOCATION:Tottenham Hotspur Stadium
+DESCRIPTION:Tottenham Hotspur v Coventry City - Tottenham Hotspur Stadium 
+ - Premier League - Live on Sky Sports Premier League and Sky Sports Main E
+ vent
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7fdbe94249e1911ab19160d3107beeba@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261023T190000Z
+DTEND:20261023T210000Z
+SUMMARY:Ipswich Town v Nottingham Forest
+LOCATION:Portman Road
+DESCRIPTION:Ipswich Town v Nottingham Forest - Portman Road - Premier Leag
+ ue - Live on Sky Sports Main Event HD
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5a53ccf7c20ee9395c1eafc66eb4efab@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261024T113000Z
+DTEND:20261024T133000Z
+SUMMARY:Aston Villa v Manchester City
+LOCATION:Villa Park
+DESCRIPTION:Aston Villa v Manchester City - Villa Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3ea152d2defb7cf5d1bb112a71fa3479@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261024T140000Z
+DTEND:20261024T160000Z
+SUMMARY:Arsenal v Everton
+LOCATION:Emirates Stadium
+DESCRIPTION:Arsenal v Everton - Emirates Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d737e65fcafde34dc4ad627bb7429d0e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261024T140000Z
+DTEND:20261024T160000Z
+SUMMARY:Coventry City v Fulham
+LOCATION:The Coventry Building Society Arena
+DESCRIPTION:Coventry City v Fulham - The Coventry Building Society Arena -
+  Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5a2785fbe55bc6b52e868b1d209b2cd2@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261024T163000Z
+DTEND:20261024T183000Z
+SUMMARY:Chelsea v Tottenham Hotspur
+LOCATION:Stamford Bridge
+DESCRIPTION:Chelsea v Tottenham Hotspur - Stamford Bridge - Premier League
+  - Live on Sky Sports Premier League\, Sky Sports Main Event and Sky Sport
+ s+
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0cb7bb03aed26a18acdfd7105db24c91@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261025T140000Z
+DTEND:20261025T160000Z
+SUMMARY:Crystal Palace v Newcastle United
+LOCATION:Selhurst Park
+DESCRIPTION:Crystal Palace v Newcastle United - Selhurst Park - Premier Le
+ ague - Live on Sky Sports+
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9677fa65addb2739d84b9bef9a0d6712@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261025T140000Z
+DTEND:20261025T160000Z
+SUMMARY:Hull City v Brentford
+LOCATION:MKM Stadium
+DESCRIPTION:Hull City v Brentford - MKM Stadium - Premier League - Live on
+  Sky Sports Golf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8074d387a83fcc5259bd1463522be56e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261025T140000Z
+DTEND:20261025T160000Z
+SUMMARY:Liverpool v Brighton and Hove Albion
+LOCATION:Anfield
+DESCRIPTION:Liverpool v Brighton and Hove Albion - Anfield - Premier Leagu
+ e - Live on Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5b9231890128d29c75b034034a0a31db@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261025T140000Z
+DTEND:20261025T160000Z
+SUMMARY:Manchester United v Bournemouth
+LOCATION:Old Trafford
+DESCRIPTION:Manchester United v Bournemouth - Old Trafford - Premier Leagu
+ e - Live on Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:646de3931c0318b32e23a9b8f1342a7e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261025T163000Z
+DTEND:20261025T183000Z
+SUMMARY:Sunderland v Leeds United
+LOCATION:Stadium of Light
+DESCRIPTION:Sunderland v Leeds United - Stadium of Light - Premier League 
+ - Live on Sky Sports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a89c4d4e121ab483684b0461d1205629@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261031T123000Z
+DTEND:20261031T143000Z
+SUMMARY:Chelsea v Manchester United
+LOCATION:Stamford Bridge
+DESCRIPTION:Chelsea v Manchester United - Stamford Bridge - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:777b1f363d3eb1804f4eb4bdf6213a76@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261031T150000Z
+DTEND:20261031T170000Z
+SUMMARY:Bournemouth v Leeds United
+LOCATION:Vitality Stadium
+DESCRIPTION:Bournemouth v Leeds United - Vitality Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:192b884fef650eece6acfe7ac33ae73a@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261031T150000Z
+DTEND:20261031T170000Z
+SUMMARY:Brentford v Nottingham Forest
+LOCATION:Gtech Community Stadium
+DESCRIPTION:Brentford v Nottingham Forest - Gtech Community Stadium - Prem
+ ier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f4faabab20c65704743cdb56c7a8a58a@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261031T150000Z
+DTEND:20261031T170000Z
+SUMMARY:Coventry City v Sunderland
+LOCATION:The Coventry Building Society Arena
+DESCRIPTION:Coventry City v Sunderland - The Coventry Building Society Are
+ na - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7bbd626397add8e7a50321a03381c2bc@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261031T150000Z
+DTEND:20261031T170000Z
+SUMMARY:Hull City v Ipswich Town
+LOCATION:MKM Stadium
+DESCRIPTION:Hull City v Ipswich Town - MKM Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:460ade7c55d37550e006ff687873d245@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261031T150000Z
+DTEND:20261031T170000Z
+SUMMARY:Manchester City v Brighton and Hove Albion
+LOCATION:Etihad Stadium
+DESCRIPTION:Manchester City v Brighton and Hove Albion - Etihad Stadium - 
+ Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:328eea2a7e583a8f8df6054ae1451dbc@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261031T173000Z
+DTEND:20261031T193000Z
+SUMMARY:Tottenham Hotspur v Crystal Palace
+LOCATION:Tottenham Hotspur Stadium
+DESCRIPTION:Tottenham Hotspur v Crystal Palace - Tottenham Hotspur Stadium
+  - Premier League - Live on Sky Sports Main Event and Sky Sports Football
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d0c3c895520e67e62181d3600b9121ab@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261031T200000Z
+DTEND:20261031T220000Z
+SUMMARY:Aston Villa v Fulham
+LOCATION:Villa Park
+DESCRIPTION:Aston Villa v Fulham - Villa Park - Premier League - Live on S
+ ky Sports Premier League and Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e0deacb45fd16e9bd5ae63a6b80f48a3@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261101T163000Z
+DTEND:20261101T183000Z
+SUMMARY:Liverpool v Arsenal
+LOCATION:Anfield
+DESCRIPTION:Liverpool v Arsenal - Anfield - Premier League - Live on Sky S
+ ports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:14c95eac2d1e10a84c816ae4583ca8b5@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261102T200000Z
+DTEND:20261102T220000Z
+SUMMARY:Newcastle United v Everton
+LOCATION:St James' Park\, Newcastle
+DESCRIPTION:Newcastle United v Everton - St James' Park\, Newcastle - Prem
+ ier League - Live on Sky Sports Premier League and Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5180799eeed901db51acea54d70e44fe@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261106T200000Z
+DTEND:20261106T220000Z
+SUMMARY:Everton v Coventry City
+LOCATION:Hill Dickinson Stadium
+DESCRIPTION:Everton v Coventry City - Hill Dickinson Stadium - Premier Lea
+ gue - Live on Sky Sports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e17b362baeedf580af38777bcad09c59@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261107T123000Z
+DTEND:20261107T143000Z
+SUMMARY:Leeds United v Tottenham Hotspur
+LOCATION:Elland Road
+DESCRIPTION:Leeds United v Tottenham Hotspur - Elland Road - Premier Leagu
+ e
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ce5f2ab0e18dd1362282d9872a97c5d9@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261107T150000Z
+DTEND:20261107T170000Z
+SUMMARY:Arsenal v Hull City
+LOCATION:Emirates Stadium
+DESCRIPTION:Arsenal v Hull City - Emirates Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5b55c30abc4e45e77b2d66e71676920a@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261107T150000Z
+DTEND:20261107T170000Z
+SUMMARY:Fulham v Newcastle United
+LOCATION:Craven Cottage
+DESCRIPTION:Fulham v Newcastle United - Craven Cottage - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4b1a2a97da3aa8653b560cec84d32bd1@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261107T173000Z
+DTEND:20261107T193000Z
+SUMMARY:Nottingham Forest v Manchester City
+LOCATION:The City Ground
+DESCRIPTION:Nottingham Forest v Manchester City - The City Ground - Premie
+ r League - Live on Sky Sports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:91f082d7c39c985b0412931fec02fe79@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261108T140000Z
+DTEND:20261108T160000Z
+SUMMARY:Brighton and Hove Albion v Brentford
+LOCATION:Amex Stadium
+DESCRIPTION:Brighton and Hove Albion v Brentford - Amex Stadium - Premier 
+ League - Live on Sky Sports+
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9f7b7c4041330f781fcbc4cbdd83d419@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261108T140000Z
+DTEND:20261108T160000Z
+SUMMARY:Crystal Palace v Liverpool
+LOCATION:Selhurst Park
+DESCRIPTION:Crystal Palace v Liverpool - Selhurst Park - Premier League - 
+ Live on Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:426d8cbf7934b1774b437b7a3b55752e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261108T140000Z
+DTEND:20261108T160000Z
+SUMMARY:Ipswich Town v Bournemouth
+LOCATION:Portman Road
+DESCRIPTION:Ipswich Town v Bournemouth - Portman Road - Premier League - L
+ ive on Sky Sports Cricket
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1a28d41b4e285cb8064d0a8e98369bd8@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261108T140000Z
+DTEND:20261108T160000Z
+SUMMARY:Sunderland v Chelsea
+LOCATION:Stadium of Light
+DESCRIPTION:Sunderland v Chelsea - Stadium of Light - Premier League - Liv
+ e on Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:66982b3080c177299e1c1b805a29d38a@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261108T163000Z
+DTEND:20261108T183000Z
+SUMMARY:Manchester United v Aston Villa
+LOCATION:Old Trafford
+DESCRIPTION:Manchester United v Aston Villa - Old Trafford - Premier Leagu
+ e - Live on Sky Sports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a7d160fa148edd4a7cd18bfaf31ecbb9@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261121T123000Z
+DTEND:20261121T143000Z
+SUMMARY:Manchester City v Fulham
+LOCATION:Etihad Stadium
+DESCRIPTION:Manchester City v Fulham - Etihad Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:547639b6b1a9b06e249edacd8e10ed47@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261121T150000Z
+DTEND:20261121T170000Z
+SUMMARY:Aston Villa v Sunderland
+LOCATION:Villa Park
+DESCRIPTION:Aston Villa v Sunderland - Villa Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:90442f4592e253e037986488853c9b69@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261121T150000Z
+DTEND:20261121T170000Z
+SUMMARY:Bournemouth v Nottingham Forest
+LOCATION:Vitality Stadium
+DESCRIPTION:Bournemouth v Nottingham Forest - Vitality Stadium - Premier L
+ eague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:88ef85ab6416d4ff183aaac1f5318518@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261121T150000Z
+DTEND:20261121T170000Z
+SUMMARY:Chelsea v Leeds United
+LOCATION:Stamford Bridge
+DESCRIPTION:Chelsea v Leeds United - Stamford Bridge - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:60ed20afaea31cbb53f8723f1632de2e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261121T150000Z
+DTEND:20261121T170000Z
+SUMMARY:Coventry City v Crystal Palace
+LOCATION:The Coventry Building Society Arena
+DESCRIPTION:Coventry City v Crystal Palace - The Coventry Building Society
+  Arena - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8fab78943fe316a371ab46ca4bfda169@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261121T150000Z
+DTEND:20261121T170000Z
+SUMMARY:Tottenham Hotspur v Ipswich Town
+LOCATION:Tottenham Hotspur Stadium
+DESCRIPTION:Tottenham Hotspur v Ipswich Town - Tottenham Hotspur Stadium -
+  Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3091e5810f3c28685644b34a2405b736@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261121T173000Z
+DTEND:20261121T193000Z
+SUMMARY:Newcastle United v Arsenal
+LOCATION:St James' Park\, Newcastle
+DESCRIPTION:Newcastle United v Arsenal - St James' Park\, Newcastle - Prem
+ ier League - Live on Sky Sports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:94192239a793a66207db72e15e67c88b@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261122T140000Z
+DTEND:20261122T160000Z
+SUMMARY:Hull City v Brighton and Hove Albion
+LOCATION:MKM Stadium
+DESCRIPTION:Hull City v Brighton and Hove Albion - MKM Stadium - Premier L
+ eague - Live on Sky Sports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:482ca0237300b1cf9cafaa63808899c6@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261122T163000Z
+DTEND:20261122T183000Z
+SUMMARY:Liverpool v Manchester United
+LOCATION:Anfield
+DESCRIPTION:Liverpool v Manchester United - Anfield - Premier League - Liv
+ e on Sky Sports Premier League and Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:51e67cee8587d72eca8d4b0c1464dc1f@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261123T200000Z
+DTEND:20261123T220000Z
+SUMMARY:Brentford v Everton
+LOCATION:Gtech Community Stadium
+DESCRIPTION:Brentford v Everton - Gtech Community Stadium - Premier League
+  - Live on Sky Sports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:656e90b000ab0a1961425d5cb63f9cfa@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261127T200000Z
+DTEND:20261127T220000Z
+SUMMARY:Nottingham Forest v Chelsea
+LOCATION:The City Ground
+DESCRIPTION:Nottingham Forest v Chelsea - The City Ground - Premier League
+  - Live on Sky Sports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a1cec99a1d924795fb0b327d0e5dbd5e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261128T150000Z
+DTEND:20261128T170000Z
+SUMMARY:Leeds United v Coventry City
+LOCATION:Elland Road
+DESCRIPTION:Leeds United v Coventry City - Elland Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b3ab9f3a0a76818d350f4cc00203d025@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261128T150000Z
+DTEND:20261128T170000Z
+SUMMARY:Manchester United v Brentford
+LOCATION:Old Trafford
+DESCRIPTION:Manchester United v Brentford - Old Trafford - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2632db827a478e36ee324c17ef4b7e98@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261128T173000Z
+DTEND:20261128T193000Z
+SUMMARY:Ipswich Town v Aston Villa
+LOCATION:Portman Road
+DESCRIPTION:Ipswich Town v Aston Villa - Portman Road - Premier League - L
+ ive on Sky Sports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:48eac44896c22ceccd0d681ba062dca7@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261129T120000Z
+DTEND:20261129T140000Z
+SUMMARY:Everton v Liverpool
+LOCATION:Hill Dickinson Stadium
+DESCRIPTION:Everton v Liverpool - Hill Dickinson Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cfff1d3c12e44dc84a4dd72095463116@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261129T140500Z
+DTEND:20261129T160500Z
+SUMMARY:Brighton and Hove Albion v Newcastle United
+LOCATION:Amex Stadium
+DESCRIPTION:Brighton and Hove Albion v Newcastle United - Amex Stadium - P
+ remier League - Live on Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1100614fe46335b3c7d181ef1401d3ad@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261129T140500Z
+DTEND:20261129T160500Z
+SUMMARY:Crystal Palace v Hull City
+LOCATION:Selhurst Park
+DESCRIPTION:Crystal Palace v Hull City - Selhurst Park - Premier League - 
+ Live on Sky Sports Cricket
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1c193bae1eb9a5c50dfc6587c681591e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261129T140500Z
+DTEND:20261129T160500Z
+SUMMARY:Fulham v Bournemouth
+LOCATION:Craven Cottage
+DESCRIPTION:Fulham v Bournemouth - Craven Cottage - Premier League - Live 
+ on Sky Sports+
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4b90de4995dcd8c2b8a5e2924e170e68@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261129T140500Z
+DTEND:20261129T160500Z
+SUMMARY:Sunderland v Tottenham Hotspur
+LOCATION:Stadium of Light
+DESCRIPTION:Sunderland v Tottenham Hotspur - Stadium of Light - Premier Le
+ ague - Live on Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4536e644ad51ef9e52f9afb5f4c55be1@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261129T163000Z
+DTEND:20261129T183000Z
+SUMMARY:Arsenal v Manchester City
+LOCATION:Emirates Stadium
+DESCRIPTION:Arsenal v Manchester City - Emirates Stadium - Premier League 
+ - Live on Sky Sports Main Event and Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3b7dee8eab332413b61584f8d7bbc65a@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261201T200000Z
+DTEND:20261201T220000Z
+SUMMARY:Coventry City v Ipswich Town
+LOCATION:The Coventry Building Society Arena
+DESCRIPTION:Coventry City v Ipswich Town - The Coventry Building Society A
+ rena - Premier League - Live on Sky Sports Main Event and Sky Sports Premi
+ er League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:45708270e4959d868ec1ec22789a2c72@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261202T193000Z
+DTEND:20261202T213000Z
+SUMMARY:Chelsea v Crystal Palace
+LOCATION:Stamford Bridge
+DESCRIPTION:Chelsea v Crystal Palace - Stamford Bridge - Premier League - 
+ Live on Sky Sports Cricket and Sky Sports+ Red Button
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:11ade0437af96ccbf3f93aa61edf498b@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261202T193000Z
+DTEND:20261202T213000Z
+SUMMARY:Hull City v Nottingham Forest
+LOCATION:MKM Stadium
+DESCRIPTION:Hull City v Nottingham Forest - MKM Stadium - Premier League -
+  Live on Sky Sports+ Red Button
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:110e38e27e67ea7cc0ed1928cf4dc547@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261202T193000Z
+DTEND:20261202T213000Z
+SUMMARY:Liverpool v Sunderland
+LOCATION:Anfield
+DESCRIPTION:Liverpool v Sunderland - Anfield - Premier League - Live on Sk
+ y Sports+ Red Button and Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:69893eeccaa62bc9025122aaf8461fc3@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261202T193000Z
+DTEND:20261202T213000Z
+SUMMARY:Manchester City v Leeds United
+LOCATION:Etihad Stadium
+DESCRIPTION:Manchester City v Leeds United - Etihad Stadium - Premier Leag
+ ue - Live on Sky Sports+ Red Button and Sky Sports+
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:490041a1c84314bba92cfcaa91fe4d04@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261202T201500Z
+DTEND:20261202T221500Z
+SUMMARY:Aston Villa v Everton
+LOCATION:Villa Park
+DESCRIPTION:Aston Villa v Everton - Villa Park - Premier League - Live on 
+ Sky Sports F1 and Sky Sports+ Red Button
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0b18504ea8e946140fb367d1b76d19a0@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261202T201500Z
+DTEND:20261202T221500Z
+SUMMARY:Bournemouth v Brighton and Hove Albion
+LOCATION:Vitality Stadium
+DESCRIPTION:Bournemouth v Brighton and Hove Albion - Vitality Stadium - Pr
+ emier League - Live on Sky Sports Tennis and Sky Sports+ Red Button
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:74fa9d83008e135d42281f01bcd51a8d@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261202T201500Z
+DTEND:20261202T221500Z
+SUMMARY:Brentford v Arsenal
+LOCATION:Gtech Community Stadium
+DESCRIPTION:Brentford v Arsenal - Gtech Community Stadium - Premier League
+  - Live on Sky Sports Football and Sky Sports+ Red Button
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:327599030ca7fcebe1e0b421a39a6990@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261202T201500Z
+DTEND:20261202T221500Z
+SUMMARY:Newcastle United v Manchester United
+LOCATION:St James' Park\, Newcastle
+DESCRIPTION:Newcastle United v Manchester United - St James' Park\, Newcas
+ tle - Premier League - Live on Sky Sports Premier League and Sky Sports+ R
+ ed Button
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:964f8b156a228e38d778b9cc42705fc9@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261203T200000Z
+DTEND:20261203T220000Z
+SUMMARY:Tottenham Hotspur v Fulham
+LOCATION:Tottenham Hotspur Stadium
+DESCRIPTION:Tottenham Hotspur v Fulham - Tottenham Hotspur Stadium - Premi
+ er League - Live on Sky Sports+ Red Button\, Sky Sports Premier League and
+  Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:73d6ab76cace1b9d0d4ca3704e280dda@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261205T123000Z
+DTEND:20261205T143000Z
+SUMMARY:Chelsea v Liverpool
+LOCATION:Stamford Bridge
+DESCRIPTION:Chelsea v Liverpool - Stamford Bridge - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6689c32f6f8bde7c52be60b5bf9f6080@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261205T150000Z
+DTEND:20261205T170000Z
+SUMMARY:Aston Villa v Crystal Palace
+LOCATION:Villa Park
+DESCRIPTION:Aston Villa v Crystal Palace - Villa Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:41e3cb4f0a52a728924eb00312cdc6dc@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261205T150000Z
+DTEND:20261205T170000Z
+SUMMARY:Bournemouth v Hull City
+LOCATION:Vitality Stadium
+DESCRIPTION:Bournemouth v Hull City - Vitality Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6c65cfe7fa87c8996998b51700044e0b@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261205T150000Z
+DTEND:20261205T170000Z
+SUMMARY:Leeds United v Ipswich Town
+LOCATION:Elland Road
+DESCRIPTION:Leeds United v Ipswich Town - Elland Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f33bd0c9dbbcbc73a35e562cec14d2e9@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261205T150000Z
+DTEND:20261205T170000Z
+SUMMARY:Manchester United v Coventry City
+LOCATION:Old Trafford
+DESCRIPTION:Manchester United v Coventry City - Old Trafford - Premier Lea
+ gue
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c0688fb1cb5fb0da4401921158c82f5e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261205T173000Z
+DTEND:20261205T193000Z
+SUMMARY:Nottingham Forest v Brighton and Hove Albion
+LOCATION:The City Ground
+DESCRIPTION:Nottingham Forest v Brighton and Hove Albion - The City Ground
+  - Premier League - Live on Sky Sports Football and Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2daddd8e7b7b593816f7d10a6b9b6b0a@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261205T200000Z
+DTEND:20261205T220000Z
+SUMMARY:Brentford v Manchester City
+LOCATION:Gtech Community Stadium
+DESCRIPTION:Brentford v Manchester City - Gtech Community Stadium - Premie
+ r League - Live on Sky Sports Premier League and Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b830c0ddc80084ebfeecd07ac2e61f0e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261206T140000Z
+DTEND:20261206T160000Z
+SUMMARY:Everton v Fulham
+LOCATION:Hill Dickinson Stadium
+DESCRIPTION:Everton v Fulham - Hill Dickinson Stadium - Premier League - L
+ ive on Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4398bf0b02a73ea03679e25e03350552@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261206T140000Z
+DTEND:20261206T160000Z
+SUMMARY:Newcastle United v Sunderland
+LOCATION:St James' Park\, Newcastle
+DESCRIPTION:Newcastle United v Sunderland - St James' Park and Newcastle -
+  Premier League - Live on Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:dae304bd109a442cafc22cf81a1a224d@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261206T163000Z
+DTEND:20261206T183000Z
+SUMMARY:Tottenham Hotspur v Arsenal
+LOCATION:Tottenham Hotspur Stadium
+DESCRIPTION:Tottenham Hotspur v Arsenal - Tottenham Hotspur Stadium - Prem
+ ier League - Live on Sky Sports Football and Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e27106dafdb3f38cd29fa281c0415dc4@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261212T150000Z
+DTEND:20261212T170000Z
+SUMMARY:Fulham v Brentford
+LOCATION:Craven Cottage
+DESCRIPTION:Fulham v Brentford - Craven Cottage - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fc3c8cf01a1cc19308f96ed44781d9a4@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261212T150000Z
+DTEND:20261212T170000Z
+SUMMARY:Ipswich Town v Newcastle United
+LOCATION:Portman Road
+DESCRIPTION:Ipswich Town v Newcastle United - Portman Road - Premier Leagu
+ e
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f17c49e9ae56153ef4ac0f5fc1c0d056@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261212T150000Z
+DTEND:20261212T170000Z
+SUMMARY:Liverpool v Leeds United
+LOCATION:Anfield
+DESCRIPTION:Liverpool v Leeds United - Anfield - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c249a62287010acd09578eda5a82010d@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261212T173000Z
+DTEND:20261212T193000Z
+SUMMARY:Manchester City v Chelsea
+LOCATION:Etihad Stadium
+DESCRIPTION:Manchester City v Chelsea - Etihad Stadium - Premier League - 
+ Live on Sky Sports Football and Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:60706566db02ed90a6e8e9ed996e0911@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261213T140000Z
+DTEND:20261213T160000Z
+SUMMARY:Arsenal v Bournemouth
+LOCATION:Emirates Stadium
+DESCRIPTION:Arsenal v Bournemouth - Emirates Stadium - Premier League - Li
+ ve on Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:34e0aa8eb473f5734060c99fa0df027a@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261213T140000Z
+DTEND:20261213T160000Z
+SUMMARY:Brighton and Hove Albion v Everton
+LOCATION:Amex Stadium
+DESCRIPTION:Brighton and Hove Albion v Everton - Amex Stadium - Premier Le
+ ague - Live on Sky Sports Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eb379c1e307498d7335a50e645609669@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261213T140000Z
+DTEND:20261213T160000Z
+SUMMARY:Sunderland v Nottingham Forest
+LOCATION:Stadium of Light
+DESCRIPTION:Sunderland v Nottingham Forest - Stadium of Light - Premier Le
+ ague - Live on Sky Sports+
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cf2e70216271c407c9a6a87cd2feb1b6@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261213T163000Z
+DTEND:20261213T183000Z
+SUMMARY:Coventry City v Aston Villa
+LOCATION:The Coventry Building Society Arena
+DESCRIPTION:Coventry City v Aston Villa - The Coventry Building Society Ar
+ ena - Premier League - Live on Sky Sports Premier League and Sky Sports Ma
+ in Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ae52f48bc4f0ded88b07fe8e9d0c0b6a@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
+SUMMARY:Crystal Palace v Manchester United
+LOCATION:Selhurst Park
+DESCRIPTION:Crystal Palace v Manchester United - Selhurst Park - Premier L
+ eague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9a2a97ce5d87628c7c8a8d46dde76757@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261214T200000Z
+DTEND:20261214T220000Z
+SUMMARY:Hull City v Tottenham Hotspur
+LOCATION:MKM Stadium
+DESCRIPTION:Hull City v Tottenham Hotspur - MKM Stadium - Premier League -
+  Live on Sky Sports Main Event and Sky Sports Football
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a9eb4eac080264d0b749b6f69fd8c106@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261219T123000Z
+DTEND:20261219T143000Z
+SUMMARY:Brentford v Newcastle United
+LOCATION:Gtech Community Stadium
+DESCRIPTION:Brentford v Newcastle United - Gtech Community Stadium - Premi
+ er League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a6ec384bbc2e7bfb7639751954d311cb@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261219T150000Z
+DTEND:20261219T170000Z
+SUMMARY:Bournemouth v Coventry City
+LOCATION:Vitality Stadium
+DESCRIPTION:Bournemouth v Coventry City - Vitality Stadium - Premier Leagu
+ e
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3dd3c703132ead216675617a219018a8@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261219T150000Z
+DTEND:20261219T170000Z
+SUMMARY:Leeds United v Fulham
+LOCATION:Elland Road
+DESCRIPTION:Leeds United v Fulham - Elland Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ce37641e68be297c36e3fb9283adf904@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261219T150000Z
+DTEND:20261219T170000Z
+SUMMARY:Manchester City v Hull City
+LOCATION:Etihad Stadium
+DESCRIPTION:Manchester City v Hull City - Etihad Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:aa005c0f3102d3c4a077771fef268125@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261219T173000Z
+DTEND:20261219T193000Z
+SUMMARY:Liverpool v Tottenham Hotspur
+LOCATION:Anfield
+DESCRIPTION:Liverpool v Tottenham Hotspur - Anfield - Premier League - Liv
+ e on Sky Sports Main Event and Sky Sports Football
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9ff3f29fffe80d94c166c939022fadad@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261220T140000Z
+DTEND:20261220T160000Z
+SUMMARY:Brighton and Hove Albion v Ipswich Town
+LOCATION:Amex Stadium
+DESCRIPTION:Brighton and Hove Albion v Ipswich Town - Amex Stadium - Premi
+ er League - Live on Sky Sports
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cebb467da81b1701643ce9f15b95ec57@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261220T140000Z
+DTEND:20261220T160000Z
+SUMMARY:Nottingham Forest v Everton
+LOCATION:The City Ground
+DESCRIPTION:Nottingham Forest v Everton - The City Ground - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2a58abf71d6a874485aee53deb129c9a@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261220T140000Z
+DTEND:20261220T160000Z
+SUMMARY:Sunderland v Crystal Palace
+LOCATION:Stadium of Light
+DESCRIPTION:Sunderland v Crystal Palace - Stadium of Light - Premier Leagu
+ e - Live on Sky Sports
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2e10e9f82ae4f18e9447c956b489fdac@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261220T163000Z
+DTEND:20261220T183000Z
+SUMMARY:Arsenal v Manchester United
+LOCATION:Emirates Stadium
+DESCRIPTION:Arsenal v Manchester United - Emirates Stadium - Premier Leagu
+ e - Live on Sky Sports Football and Sky Sports Main Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:43ae159e6fc1437aadcb4058f9c385d2@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261221T200000Z
+DTEND:20261221T220000Z
+SUMMARY:Chelsea v Aston Villa
+LOCATION:Stamford Bridge
+DESCRIPTION:Chelsea v Aston Villa - Stamford Bridge - Premier League - Liv
+ e on Sky Sports Main Event and Sky Sports Football
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:76e10e1771107afd8fe45568e8c6d8c1@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261226T123000Z
+DTEND:20261226T143000Z
+SUMMARY:Aston Villa v Leeds United
+LOCATION:Villa Park
+DESCRIPTION:Aston Villa v Leeds United - Villa Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:194818482e828d7bd85225b428d58600@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:Everton v Sunderland
+LOCATION:Hill Dickinson Stadium
+DESCRIPTION:Everton v Sunderland - Hill Dickinson Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c512ec652f2e5649adb0f18ae74264fd@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:Fulham v Brighton and Hove Albion
+LOCATION:Craven Cottage
+DESCRIPTION:Fulham v Brighton and Hove Albion - Craven Cottage - Premier L
+ eague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ba4c8b4fbcbee58f0b55b7437cfd6d75@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:Ipswich Town v Brentford
+LOCATION:Portman Road
+DESCRIPTION:Ipswich Town v Brentford - Portman Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d09ec1b5591c49c117e7ab83316240ef@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:Tottenham Hotspur v Bournemouth
+LOCATION:Tottenham Hotspur Stadium
+DESCRIPTION:Tottenham Hotspur v Bournemouth - Tottenham Hotspur Stadium - 
+ Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:04bd84befce256c4ceb2b000e97c4994@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261226T173000Z
+DTEND:20261226T193000Z
+SUMMARY:Hull City v Liverpool
+LOCATION:MKM Stadium
+DESCRIPTION:Hull City v Liverpool - MKM Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:90b7f34097f44fbb6e172cc14d9d3f57@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261226T200000Z
+DTEND:20261226T220000Z
+SUMMARY:Newcastle United v Manchester City
+LOCATION:St James' Park\, Newcastle
+DESCRIPTION:Newcastle United v Manchester City - St James' Park\, Newcastl
+ e - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8291a48e84c386a00662b720dc7436db@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261227T140000Z
+DTEND:20261227T160000Z
+SUMMARY:Coventry City v Chelsea
+LOCATION:The Coventry Building Society Arena
+DESCRIPTION:Coventry City v Chelsea - The Coventry Building Society Arena 
+ - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cf0070b4f3f3fbfb4f53f91b9761ba05@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261227T163000Z
+DTEND:20261227T183000Z
+SUMMARY:Manchester United v Nottingham Forest
+LOCATION:Old Trafford
+DESCRIPTION:Manchester United v Nottingham Forest - Old Trafford - Premier
+  League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:78d271cdf0ef1b4773cdb5a2e9d35d64@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261227T190000Z
+DTEND:20261227T210000Z
+SUMMARY:Crystal Palace v Arsenal
+LOCATION:Selhurst Park
+DESCRIPTION:Crystal Palace v Arsenal - Selhurst Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:823197ca04f94ff5d58cbb3394f2eefb@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261229T193000Z
+DTEND:20261229T213000Z
+SUMMARY:Hull City v Leeds United
+LOCATION:MKM Stadium
+DESCRIPTION:Hull City v Leeds United - MKM Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:00a9ab21ad2bb8dd8274ec2877aa8ac5@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261229T193000Z
+DTEND:20261229T213000Z
+SUMMARY:Tottenham Hotspur v Brighton and Hove Albion
+LOCATION:Tottenham Hotspur Stadium
+DESCRIPTION:Tottenham Hotspur v Brighton and Hove Albion - Tottenham Hotsp
+ ur Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:03ccbf4054df51ab5e42cedb79e3386c@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261229T201500Z
+DTEND:20261229T221500Z
+SUMMARY:Everton v Manchester City
+LOCATION:Hill Dickinson Stadium
+DESCRIPTION:Everton v Manchester City - Hill Dickinson Stadium - Premier L
+ eague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1704b38502f463ebfb84e981ee7d62a0@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261230T193000Z
+DTEND:20261230T213000Z
+SUMMARY:Coventry City v Brentford
+LOCATION:The Coventry Building Society Arena
+DESCRIPTION:Coventry City v Brentford - The Coventry Building Society Aren
+ a - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c5681cdb77930f213954f8a64821ce48@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261230T193000Z
+DTEND:20261230T213000Z
+SUMMARY:Crystal Palace v Bournemouth
+LOCATION:Selhurst Park
+DESCRIPTION:Crystal Palace v Bournemouth - Selhurst Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1550b728e62c7e69641f642bf09dd5c1@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261230T193000Z
+DTEND:20261230T213000Z
+SUMMARY:Fulham v Arsenal
+LOCATION:Craven Cottage
+DESCRIPTION:Fulham v Arsenal - Craven Cottage - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5f4e63a3a9b315f64a6ed922a7e70f5b@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261230T193000Z
+DTEND:20261230T213000Z
+SUMMARY:Manchester United v Sunderland
+LOCATION:Old Trafford
+DESCRIPTION:Manchester United v Sunderland - Old Trafford - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d09191be33791752b836db6f80c247e7@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261230T193000Z
+DTEND:20261230T213000Z
+SUMMARY:Newcastle United v Nottingham Forest
+LOCATION:St James' Park\, Newcastle
+DESCRIPTION:Newcastle United v Nottingham Forest - St James' Park\, Newcas
+ tle - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c301d394461f14080c4f1ff630cf95b6@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261230T201500Z
+DTEND:20261230T221500Z
+SUMMARY:Aston Villa v Liverpool
+LOCATION:Villa Park
+DESCRIPTION:Aston Villa v Liverpool - Villa Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:26f3d433a6cea52d3c4dff0c4bbb1b12@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20261230T201500Z
+DTEND:20261230T221500Z
+SUMMARY:Ipswich Town v Chelsea
+LOCATION:Portman Road
+DESCRIPTION:Ipswich Town v Chelsea - Portman Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5953d3327afcd2a53b4202be6eb51720@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270101T200000Z
+DTEND:20270101T220000Z
+SUMMARY:Leeds United v Everton
+LOCATION:Elland Road
+DESCRIPTION:Leeds United v Everton - Elland Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7091a50b8fb52930ef0a38eb2b1ccf03@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270102T123000Z
+DTEND:20270102T143000Z
+SUMMARY:Brighton and Hove Albion v Manchester United
+LOCATION:Amex Stadium
+DESCRIPTION:Brighton and Hove Albion v Manchester United - Amex Stadium - 
+ Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ce4846964a4f2d7fb09c17e80ed7fc38@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270102T150000Z
+DTEND:20270102T170000Z
+SUMMARY:Arsenal v Ipswich Town
+LOCATION:Emirates Stadium
+DESCRIPTION:Arsenal v Ipswich Town - Emirates Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:dda918fae5598e23836af7edbd0d9569@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270102T150000Z
+DTEND:20270102T170000Z
+SUMMARY:Brentford v Crystal Palace
+LOCATION:Gtech Community Stadium
+DESCRIPTION:Brentford v Crystal Palace - Gtech Community Stadium - Premier
+  League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:75c1db4659f2f9ee96f65e6c71636235@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270102T150000Z
+DTEND:20270102T170000Z
+SUMMARY:Liverpool v Coventry City
+LOCATION:Anfield
+DESCRIPTION:Liverpool v Coventry City - Anfield - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c9fec71564cf0deb3c8223bdd34bde1f@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270102T150000Z
+DTEND:20270102T170000Z
+SUMMARY:Nottingham Forest v Fulham
+LOCATION:The City Ground
+DESCRIPTION:Nottingham Forest v Fulham - The City Ground - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3a866b009f2c6b368ca0ace43e34dff3@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270102T150000Z
+DTEND:20270102T170000Z
+SUMMARY:Sunderland v Hull City
+LOCATION:Stadium of Light
+DESCRIPTION:Sunderland v Hull City - Stadium of Light - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1a467a6f79ba6c79e258efd9df586a1b@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270102T173000Z
+DTEND:20270102T193000Z
+SUMMARY:Bournemouth v Aston Villa
+LOCATION:Vitality Stadium
+DESCRIPTION:Bournemouth v Aston Villa - Vitality Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:caf5657e0413b817c90e8d338ba41f69@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270103T140000Z
+DTEND:20270103T160000Z
+SUMMARY:Chelsea v Newcastle United
+LOCATION:Stamford Bridge
+DESCRIPTION:Chelsea v Newcastle United - Stamford Bridge - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fdde6d29b118fd5302144d0b7c6c2e2c@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270103T163000Z
+DTEND:20270103T183000Z
+SUMMARY:Manchester City v Tottenham Hotspur
+LOCATION:Etihad Stadium
+DESCRIPTION:Manchester City v Tottenham Hotspur - Etihad Stadium - Premier
+  League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:96b930300a78ec04167c3a7fec5a0fad@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270105T193000Z
+DTEND:20270105T213000Z
+SUMMARY:Arsenal v Brentford
+LOCATION:Emirates Stadium
+DESCRIPTION:Arsenal v Brentford - Emirates Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f009b5480ea6fb979707402bc57e47c2@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270105T193000Z
+DTEND:20270105T213000Z
+SUMMARY:Brighton and Hove Albion v Bournemouth
+LOCATION:Amex Stadium
+DESCRIPTION:Brighton and Hove Albion v Bournemouth - Amex Stadium - Premie
+ r League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fddabe906dbe68d4540ccc1c47684168@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270105T193000Z
+DTEND:20270105T213000Z
+SUMMARY:Everton v Aston Villa
+LOCATION:Hill Dickinson Stadium
+DESCRIPTION:Everton v Aston Villa - Hill Dickinson Stadium - Premier Leagu
+ e
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:dcca318d6b8654687a844b88cc3f73f2@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270105T193000Z
+DTEND:20270105T213000Z
+SUMMARY:Nottingham Forest v Hull City
+LOCATION:The City Ground
+DESCRIPTION:Nottingham Forest v Hull City - The City Ground - Premier Leag
+ ue
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b3e40565874c79014c31b83854469427@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270105T201500Z
+DTEND:20270105T221500Z
+SUMMARY:Sunderland v Liverpool
+LOCATION:Stadium of Light
+DESCRIPTION:Sunderland v Liverpool - Stadium of Light - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c23d8904942b3c882dd6d677406354e9@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270106T193000Z
+DTEND:20270106T213000Z
+SUMMARY:Crystal Palace v Chelsea
+LOCATION:Selhurst Park
+DESCRIPTION:Crystal Palace v Chelsea - Selhurst Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:521f16839ae30ed7c4a2c1e29faff3d4@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270106T193000Z
+DTEND:20270106T213000Z
+SUMMARY:Fulham v Tottenham Hotspur
+LOCATION:Craven Cottage
+DESCRIPTION:Fulham v Tottenham Hotspur - Craven Cottage - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eeddfd2f7b54af4b9cc0a42b8ec07987@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270106T193000Z
+DTEND:20270106T213000Z
+SUMMARY:Ipswich Town v Coventry City
+LOCATION:Portman Road
+DESCRIPTION:Ipswich Town v Coventry City - Portman Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a58d10f891479e7fd2dc56d7fff28ba9@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270106T201500Z
+DTEND:20270106T221500Z
+SUMMARY:Leeds United v Manchester City
+LOCATION:Elland Road
+DESCRIPTION:Leeds United v Manchester City - Elland Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4fb950940f5500c3fc0b509ddddc099d@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270107T200000Z
+DTEND:20270107T220000Z
+SUMMARY:Manchester United v Newcastle United
+LOCATION:Old Trafford
+DESCRIPTION:Manchester United v Newcastle United - Old Trafford - Premier 
+ League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d61a15c04b0b2f1c2f51de73f62ae651@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270116T123000Z
+DTEND:20270116T143000Z
+SUMMARY:Coventry City v Everton
+LOCATION:The Coventry Building Society Arena
+DESCRIPTION:Coventry City v Everton - The Coventry Building Society Arena 
+ - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9aa88350e0f3a3b31bb880ab0c4888b5@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270116T150000Z
+DTEND:20270116T170000Z
+SUMMARY:Chelsea v Sunderland
+LOCATION:Stamford Bridge
+DESCRIPTION:Chelsea v Sunderland - Stamford Bridge - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8481f64a8478564181f27aeaf2993f4c@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270116T150000Z
+DTEND:20270116T170000Z
+SUMMARY:Hull City v Arsenal
+LOCATION:MKM Stadium
+DESCRIPTION:Hull City v Arsenal - MKM Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:167ad361c0eaa677c67dd09f0a0c80ca@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270116T150000Z
+DTEND:20270116T170000Z
+SUMMARY:Liverpool v Crystal Palace
+LOCATION:Anfield
+DESCRIPTION:Liverpool v Crystal Palace - Anfield - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4f92ac0e8e96c36119cdfe287c03d7e3@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270116T150000Z
+DTEND:20270116T170000Z
+SUMMARY:Manchester City v Nottingham Forest
+LOCATION:Etihad Stadium
+DESCRIPTION:Manchester City v Nottingham Forest - Etihad Stadium - Premier
+  League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ef4ad4dd46b44f45eeb03a6fad9a5f18@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270116T150000Z
+DTEND:20270116T170000Z
+SUMMARY:Newcastle United v Fulham
+LOCATION:St James' Park\, Newcastle
+DESCRIPTION:Newcastle United v Fulham - St James' Park\, Newcastle - Premi
+ er League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ed1d905ccf260e55c3e50586f6be7449@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270116T173000Z
+DTEND:20270116T193000Z
+SUMMARY:Aston Villa v Manchester United
+LOCATION:Villa Park
+DESCRIPTION:Aston Villa v Manchester United - Villa Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2ca44dea8f18926072481097d320be8f@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270117T140000Z
+DTEND:20270117T160000Z
+SUMMARY:Bournemouth v Ipswich Town
+LOCATION:Vitality Stadium
+DESCRIPTION:Bournemouth v Ipswich Town - Vitality Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4365b3926dfd08a1b4f47030a6c8d805@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270117T163000Z
+DTEND:20270117T183000Z
+SUMMARY:Tottenham Hotspur v Leeds United
+LOCATION:Tottenham Hotspur Stadium
+DESCRIPTION:Tottenham Hotspur v Leeds United - Tottenham Hotspur Stadium -
+  Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:65183c822735ffb1d9dea34b98377ddc@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270118T200000Z
+DTEND:20270118T220000Z
+SUMMARY:Brentford v Brighton and Hove Albion
+LOCATION:Gtech Community Stadium
+DESCRIPTION:Brentford v Brighton and Hove Albion - Gtech Community Stadium
+  - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9c73105a3ea813ac4cba2388dac90185@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270123T150000Z
+DTEND:20270123T170000Z
+SUMMARY:Fulham v Aston Villa
+LOCATION:Craven Cottage
+DESCRIPTION:Fulham v Aston Villa - Craven Cottage - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e102f2d794087a089f091f69b2b05049@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270123T150000Z
+DTEND:20270123T170000Z
+SUMMARY:Ipswich Town v Hull City
+LOCATION:Portman Road
+DESCRIPTION:Ipswich Town v Hull City - Portman Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:854835b8734c851eb1d72bee08a80fdb@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270123T173000Z
+DTEND:20270123T193000Z
+SUMMARY:Arsenal v Newcastle United
+LOCATION:Emirates Stadium
+DESCRIPTION:Arsenal v Newcastle United - Emirates Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:917d6458b5361b454d4026032d1d1963@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270123T200000Z
+DTEND:20270123T220000Z
+SUMMARY:Brighton and Hove Albion v Manchester City
+LOCATION:Amex Stadium
+DESCRIPTION:Brighton and Hove Albion v Manchester City - Amex Stadium - Pr
+ emier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ba925d895bfc31e14dbaac6e71d337de@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270124T140000Z
+DTEND:20270124T160000Z
+SUMMARY:Crystal Palace v Tottenham Hotspur
+LOCATION:Selhurst Park
+DESCRIPTION:Crystal Palace v Tottenham Hotspur - Selhurst Park - Premier L
+ eague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d92c461bbfe99f7087a695ae09872e73@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270124T140000Z
+DTEND:20270124T160000Z
+SUMMARY:Everton v Brentford
+LOCATION:Hill Dickinson Stadium
+DESCRIPTION:Everton v Brentford - Hill Dickinson Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:72b4dbb9eab85eb18e4626a0e7c88f76@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270124T140000Z
+DTEND:20270124T160000Z
+SUMMARY:Nottingham Forest v Bournemouth
+LOCATION:The City Ground
+DESCRIPTION:Nottingham Forest v Bournemouth - The City Ground - Premier Le
+ ague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:748c905fc0d03d4baa7032f2d86c0bde@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270124T140000Z
+DTEND:20270124T160000Z
+SUMMARY:Sunderland v Coventry City
+LOCATION:Stadium of Light
+DESCRIPTION:Sunderland v Coventry City - Stadium of Light - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8c5e87cbe3515640cc2591200811d49d@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270124T163000Z
+DTEND:20270124T183000Z
+SUMMARY:Manchester United v Liverpool
+LOCATION:Old Trafford
+DESCRIPTION:Manchester United v Liverpool - Old Trafford - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:527d09b2e18de9858ad3dc2d0b15d411@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270125T200000Z
+DTEND:20270125T220000Z
+SUMMARY:Leeds United v Chelsea
+LOCATION:Elland Road
+DESCRIPTION:Leeds United v Chelsea - Elland Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:520a5b83f0988e019c5875e526eb1b35@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270130T123000Z
+DTEND:20270130T143000Z
+SUMMARY:Liverpool v Everton
+LOCATION:Anfield
+DESCRIPTION:Liverpool v Everton - Anfield - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1346b2a40d773d9b6a6a5723c0983c4b@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270130T150000Z
+DTEND:20270130T170000Z
+SUMMARY:Aston Villa v Ipswich Town
+LOCATION:Villa Park
+DESCRIPTION:Aston Villa v Ipswich Town - Villa Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:34ea9ce5dc287a8c0b7eb9be2ead921e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270130T150000Z
+DTEND:20270130T170000Z
+SUMMARY:Newcastle United v Brighton and Hove Albion
+LOCATION:St James' Park\, Newcastle
+DESCRIPTION:Newcastle United v Brighton and Hove Albion - St James' Park\,
+  Newcastle - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:141e836053cbbd231022921d9018cd3d@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270130T173000Z
+DTEND:20270130T193000Z
+SUMMARY:Chelsea v Nottingham Forest
+LOCATION:Stamford Bridge
+DESCRIPTION:Chelsea v Nottingham Forest - Stamford Bridge - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2a636dd8fe3bc5f5c825646b55bba4f3@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270131T140000Z
+DTEND:20270131T160000Z
+SUMMARY:Bournemouth v Fulham
+LOCATION:Vitality Stadium
+DESCRIPTION:Bournemouth v Fulham - Vitality Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2f87931cbb09425d48ad5fbfeca668be@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270131T140000Z
+DTEND:20270131T160000Z
+SUMMARY:Coventry City v Leeds United
+LOCATION:The Coventry Building Society Arena
+DESCRIPTION:Coventry City v Leeds United - The Coventry Building Society A
+ rena - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f6144d714ce75ca75843a83067d8863c@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270131T140000Z
+DTEND:20270131T160000Z
+SUMMARY:Hull City v Crystal Palace
+LOCATION:MKM Stadium
+DESCRIPTION:Hull City v Crystal Palace - MKM Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e4715be9e38f1069b0c2a67f15810ae7@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270131T140000Z
+DTEND:20270131T160000Z
+SUMMARY:Tottenham Hotspur v Sunderland
+LOCATION:Tottenham Hotspur Stadium
+DESCRIPTION:Tottenham Hotspur v Sunderland - Tottenham Hotspur Stadium - P
+ remier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:426ddee7b5f439714475dd6cd17cbff2@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270131T163000Z
+DTEND:20270131T183000Z
+SUMMARY:Manchester City v Arsenal
+LOCATION:Etihad Stadium
+DESCRIPTION:Manchester City v Arsenal - Etihad Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f01e1ea13addd750a6e84bdc77122ecd@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270201T200000Z
+DTEND:20270201T220000Z
+SUMMARY:Brentford v Manchester United
+LOCATION:Gtech Community Stadium
+DESCRIPTION:Brentford v Manchester United - Gtech Community Stadium - Prem
+ ier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a72a55b98b0444323c7959467f00493d@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:Arsenal v Liverpool
+LOCATION:Emirates Stadium
+DESCRIPTION:Arsenal v Liverpool - Emirates Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:214a0e3c85a890f02cbc827ccd48b861@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:Brighton and Hove Albion v Hull City
+LOCATION:Amex Stadium
+DESCRIPTION:Brighton and Hove Albion v Hull City - Amex Stadium - Premier 
+ League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9247658d7514bdb50cff8de09b3818e3@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:Crystal Palace v Coventry City
+LOCATION:Selhurst Park
+DESCRIPTION:Crystal Palace v Coventry City - Selhurst Park - Premier Leagu
+ e
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f1854d8aa71f85bb6d9961a42b66b8b1@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:Everton v Newcastle United
+LOCATION:Hill Dickinson Stadium
+DESCRIPTION:Everton v Newcastle United - Hill Dickinson Stadium - Premier 
+ League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:388f9d66748c1ce544e91aeadcb99d43@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:Fulham v Manchester City
+LOCATION:Craven Cottage
+DESCRIPTION:Fulham v Manchester City - Craven Cottage - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d09b016b9335de3f4aed719555bdf0b4@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:Ipswich Town v Tottenham Hotspur
+LOCATION:Portman Road
+DESCRIPTION:Ipswich Town v Tottenham Hotspur - Portman Road - Premier Leag
+ ue
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:15f2f352f521c4f6b3af2d2206e89598@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:Leeds United v Bournemouth
+LOCATION:Elland Road
+DESCRIPTION:Leeds United v Bournemouth - Elland Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:64ee073085a5f5e3e766e4d448305a12@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:Manchester United v Chelsea
+LOCATION:Old Trafford
+DESCRIPTION:Manchester United v Chelsea - Old Trafford - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4a2fe42bbc5607a3192ddc961a41a131@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:Nottingham Forest v Brentford
+LOCATION:The City Ground
+DESCRIPTION:Nottingham Forest v Brentford - The City Ground - Premier Leag
+ ue
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b289b2cb416d41aae2474947e54e51bc@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
+SUMMARY:Sunderland v Aston Villa
+LOCATION:Stadium of Light
+DESCRIPTION:Sunderland v Aston Villa - Stadium of Light - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:67012a8ccc61808720d48cd495c499d3@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270210T200000Z
+DTEND:20270210T220000Z
+SUMMARY:Aston Villa v Bournemouth
+LOCATION:Villa Park
+DESCRIPTION:Aston Villa v Bournemouth - Villa Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fbc0e9bd6d3b11fa7c8cb3855f07c05b@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270210T200000Z
+DTEND:20270210T220000Z
+SUMMARY:Coventry City v Liverpool
+LOCATION:The Coventry Building Society Arena
+DESCRIPTION:Coventry City v Liverpool - The Coventry Building Society Aren
+ a - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:79988c7ed291413ece53c8df76e7a28d@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270210T200000Z
+DTEND:20270210T220000Z
+SUMMARY:Crystal Palace v Brentford
+LOCATION:Selhurst Park
+DESCRIPTION:Crystal Palace v Brentford - Selhurst Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8502f1bb0d5ec89f4095c184f522731f@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270210T200000Z
+DTEND:20270210T220000Z
+SUMMARY:Everton v Leeds United
+LOCATION:Hill Dickinson Stadium
+DESCRIPTION:Everton v Leeds United - Hill Dickinson Stadium - Premier Leag
+ ue
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0921ea92cfe8a2f82838bcacf0d514ff@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270210T200000Z
+DTEND:20270210T220000Z
+SUMMARY:Fulham v Nottingham Forest
+LOCATION:Craven Cottage
+DESCRIPTION:Fulham v Nottingham Forest - Craven Cottage - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:aa665e591be34d27a932ef609c460230@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270210T200000Z
+DTEND:20270210T220000Z
+SUMMARY:Hull City v Sunderland
+LOCATION:MKM Stadium
+DESCRIPTION:Hull City v Sunderland - MKM Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2b9857fcf04223ac8127e7884ce653f2@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270210T200000Z
+DTEND:20270210T220000Z
+SUMMARY:Ipswich Town v Arsenal
+LOCATION:Portman Road
+DESCRIPTION:Ipswich Town v Arsenal - Portman Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:172894858c95973ae084c35f6ac5a8c3@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270210T200000Z
+DTEND:20270210T220000Z
+SUMMARY:Manchester United v Brighton and Hove Albion
+LOCATION:Old Trafford
+DESCRIPTION:Manchester United v Brighton and Hove Albion - Old Trafford - 
+ Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:58399f7463b9250ad8d9af4c7771772d@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270210T200000Z
+DTEND:20270210T220000Z
+SUMMARY:Newcastle United v Chelsea
+LOCATION:St James' Park\, Newcastle
+DESCRIPTION:Newcastle United v Chelsea - St James' Park\, Newcastle - Prem
+ ier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4fbe4b8c8e34e0d90bf1598a92ab5069@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270210T200000Z
+DTEND:20270210T220000Z
+SUMMARY:Tottenham Hotspur v Manchester City
+LOCATION:Tottenham Hotspur Stadium
+DESCRIPTION:Tottenham Hotspur v Manchester City - Tottenham Hotspur Stadiu
+ m - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f2d1366be352cbe27ea7fae429fc1faf@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
+SUMMARY:Arsenal v Fulham
+LOCATION:Emirates Stadium
+DESCRIPTION:Arsenal v Fulham - Emirates Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e50a7f3d412443b08e8fe8179e13d5a4@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
+SUMMARY:Bournemouth v Crystal Palace
+LOCATION:Vitality Stadium
+DESCRIPTION:Bournemouth v Crystal Palace - Vitality Stadium - Premier Leag
+ ue
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:91adfee00c0c2c32cf8db3bbef20326a@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
+SUMMARY:Brentford v Coventry City
+LOCATION:Gtech Community Stadium
+DESCRIPTION:Brentford v Coventry City - Gtech Community Stadium - Premier 
+ League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:107e25dfabd9883e1d48f5b16acd396b@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
+SUMMARY:Brighton and Hove Albion v Tottenham Hotspur
+LOCATION:Amex Stadium
+DESCRIPTION:Brighton and Hove Albion v Tottenham Hotspur - Amex Stadium - 
+ Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b26038aed0a1f389e54590373285945f@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
+SUMMARY:Chelsea v Ipswich Town
+LOCATION:Stamford Bridge
+DESCRIPTION:Chelsea v Ipswich Town - Stamford Bridge - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:dafc4fcb633626ae0bf171dd986626ea@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
+SUMMARY:Leeds United v Aston Villa
+LOCATION:Elland Road
+DESCRIPTION:Leeds United v Aston Villa - Elland Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fe7ad584e0b020fda2cfbb8b9d86ede4@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
+SUMMARY:Liverpool v Hull City
+LOCATION:Anfield
+DESCRIPTION:Liverpool v Hull City - Anfield - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5646a6925991e2d651261f0619d174fd@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
+SUMMARY:Manchester City v Newcastle United
+LOCATION:Etihad Stadium
+DESCRIPTION:Manchester City v Newcastle United - Etihad Stadium - Premier 
+ League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:932a62b212eab8c9da1d94469345985c@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
+SUMMARY:Nottingham Forest v Manchester United
+LOCATION:The City Ground
+DESCRIPTION:Nottingham Forest v Manchester United - The City Ground - Prem
+ ier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:08178987c4c4744267eb6476ada3e372@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
+SUMMARY:Sunderland v Everton
+LOCATION:Stadium of Light
+DESCRIPTION:Sunderland v Everton - Stadium of Light - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:678d7d5e9eeacd949d7cc62b68189063@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
+SUMMARY:Aston Villa v Chelsea
+LOCATION:Villa Park
+DESCRIPTION:Aston Villa v Chelsea - Villa Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2ac3d1b224b4a61e753fe118c8a6e57a@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
+SUMMARY:Coventry City v Bournemouth
+LOCATION:The Coventry Building Society Arena
+DESCRIPTION:Coventry City v Bournemouth - The Coventry Building Society Ar
+ ena - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d2be355aa07efbc2c68186c161382bc4@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
+SUMMARY:Crystal Palace v Sunderland
+LOCATION:Selhurst Park
+DESCRIPTION:Crystal Palace v Sunderland - Selhurst Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9171107051745ccf1954c5325c3ed9f3@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
+SUMMARY:Everton v Nottingham Forest
+LOCATION:Hill Dickinson Stadium
+DESCRIPTION:Everton v Nottingham Forest - Hill Dickinson Stadium - Premier
+  League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:60b19fad6894d087f2b460bcd605f718@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
+SUMMARY:Fulham v Leeds United
+LOCATION:Craven Cottage
+DESCRIPTION:Fulham v Leeds United - Craven Cottage - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e47eb0f0d8f25d5f169f83026d54b5ff@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
+SUMMARY:Hull City v Manchester City
+LOCATION:MKM Stadium
+DESCRIPTION:Hull City v Manchester City - MKM Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:987896bd7ec84331448862976d983b6b@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
+SUMMARY:Ipswich Town v Brighton and Hove Albion
+LOCATION:Portman Road
+DESCRIPTION:Ipswich Town v Brighton and Hove Albion - Portman Road - Premi
+ er League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c86b3158e1bcebaf64ee4486f09376e3@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
+SUMMARY:Manchester United v Arsenal
+LOCATION:Old Trafford
+DESCRIPTION:Manchester United v Arsenal - Old Trafford - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7c7e237dfb45bef7b4d7f4df95c61aec@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
+SUMMARY:Newcastle United v Brentford
+LOCATION:St James' Park\, Newcastle
+DESCRIPTION:Newcastle United v Brentford - St James' Park\, Newcastle - Pr
+ emier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0a63cfdff25b98541bbe355bf19e4bcb@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
+SUMMARY:Tottenham Hotspur v Liverpool
+LOCATION:Tottenham Hotspur Stadium
+DESCRIPTION:Tottenham Hotspur v Liverpool - Tottenham Hotspur Stadium - Pr
+ emier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e78e9e8f56eb35e304e66e8e7a776312@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Arsenal v Crystal Palace
+LOCATION:Emirates Stadium
+DESCRIPTION:Arsenal v Crystal Palace - Emirates Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:290cbbf91fa7ab007973d6e0c0a11f29@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Bournemouth v Tottenham Hotspur
+LOCATION:Vitality Stadium
+DESCRIPTION:Bournemouth v Tottenham Hotspur - Vitality Stadium - Premier L
+ eague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:539b0aafa44e6b818eb562bd87cf5e57@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Brentford v Ipswich Town
+LOCATION:Gtech Community Stadium
+DESCRIPTION:Brentford v Ipswich Town - Gtech Community Stadium - Premier L
+ eague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:473cd32296bb0292a569cf6ff35f98eb@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Brighton and Hove Albion v Fulham
+LOCATION:Amex Stadium
+DESCRIPTION:Brighton and Hove Albion v Fulham - Amex Stadium - Premier Lea
+ gue
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:90bfa81f7ebbddc4d97b262e8d7abb9c@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Chelsea v Coventry City
+LOCATION:Stamford Bridge
+DESCRIPTION:Chelsea v Coventry City - Stamford Bridge - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ed171f22359d9adfe1606f71f8809d87@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Leeds United v Hull City
+LOCATION:Elland Road
+DESCRIPTION:Leeds United v Hull City - Elland Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c793db6fc3428ab0b34fbb4ad6c9a735@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Liverpool v Aston Villa
+LOCATION:Anfield
+DESCRIPTION:Liverpool v Aston Villa - Anfield - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cd1fc7aeb3933a6c27f8bb0348e80cd7@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Manchester City v Everton
+LOCATION:Etihad Stadium
+DESCRIPTION:Manchester City v Everton - Etihad Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c50dba6ad10cc3e9857dc05b6ad77be5@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Nottingham Forest v Newcastle United
+LOCATION:The City Ground
+DESCRIPTION:Nottingham Forest v Newcastle United - The City Ground - Premi
+ er League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:77ffd33638572bcc3560af1f240d19cc@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270303T200000Z
+DTEND:20270303T220000Z
+SUMMARY:Sunderland v Manchester United
+LOCATION:Stadium of Light
+DESCRIPTION:Sunderland v Manchester United - Stadium of Light - Premier Le
+ ague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ee841e0f06a641b9f51b1c0936a805f5@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Aston Villa v Hull City
+LOCATION:Villa Park
+DESCRIPTION:Aston Villa v Hull City - Villa Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1f1280ba44db2696c270090e5b54f58b@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Bournemouth v Newcastle United
+LOCATION:Vitality Stadium
+DESCRIPTION:Bournemouth v Newcastle United - Vitality Stadium - Premier Le
+ ague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b16ae4854010677d70809dea2e641ad6@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Chelsea v Arsenal
+LOCATION:Stamford Bridge
+DESCRIPTION:Chelsea v Arsenal - Stamford Bridge - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a337c79aee5f092d4a8cc79275e490f3@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Coventry City v Manchester City
+LOCATION:The Coventry Building Society Arena
+DESCRIPTION:Coventry City v Manchester City - The Coventry Building Societ
+ y Arena - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7850a2a00d11f101ead1bc0f2107268f@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Crystal Palace v Fulham
+LOCATION:Selhurst Park
+DESCRIPTION:Crystal Palace v Fulham - Selhurst Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5e159b99a3ddc014462b27f31d56cad5@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Leeds United v Brighton and Hove Albion
+LOCATION:Elland Road
+DESCRIPTION:Leeds United v Brighton and Hove Albion - Elland Road - Premie
+ r League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:384e37358c0cb7e804ea4e7507b1b3e2@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Liverpool v Ipswich Town
+LOCATION:Anfield
+DESCRIPTION:Liverpool v Ipswich Town - Anfield - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2bc9c958490cfb799a7f61d95c38b4b8@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Manchester United v Everton
+LOCATION:Old Trafford
+DESCRIPTION:Manchester United v Everton - Old Trafford - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:501e08a86c3cf646e81c1ef75f9f3cb7@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Sunderland v Brentford
+LOCATION:Stadium of Light
+DESCRIPTION:Sunderland v Brentford - Stadium of Light - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:af9290c56f97012e9af105a213fae58c@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270313T150000Z
+DTEND:20270313T170000Z
+SUMMARY:Tottenham Hotspur v Nottingham Forest
+LOCATION:Tottenham Hotspur Stadium
+DESCRIPTION:Tottenham Hotspur v Nottingham Forest - Tottenham Hotspur Stad
+ ium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:da2fe8564bee36ce3a233a8d17811fb9@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Arsenal v Sunderland
+LOCATION:Emirates Stadium
+DESCRIPTION:Arsenal v Sunderland - Emirates Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:697971fea8ef7f5466307bb103b1346f@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Brentford v Bournemouth
+LOCATION:Gtech Community Stadium
+DESCRIPTION:Brentford v Bournemouth - Gtech Community Stadium - Premier Le
+ ague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:80e5615900e84b662dca660d6394afdc@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Brighton and Hove Albion v Coventry City
+LOCATION:Amex Stadium
+DESCRIPTION:Brighton and Hove Albion v Coventry City - Amex Stadium - Prem
+ ier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c5d3c2a214fa13492de6291c82ccdce9@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Everton v Tottenham Hotspur
+LOCATION:Hill Dickinson Stadium
+DESCRIPTION:Everton v Tottenham Hotspur - Hill Dickinson Stadium - Premier
+  League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:aa67d9e98b21fb2f682e3d9fafaf9725@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Fulham v Liverpool
+LOCATION:Craven Cottage
+DESCRIPTION:Fulham v Liverpool - Craven Cottage - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:39380583ba9aff66681e5311003fe35d@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Hull City v Chelsea
+LOCATION:MKM Stadium
+DESCRIPTION:Hull City v Chelsea - MKM Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2f209558e7fab110206207c76fdc8576@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Ipswich Town v Crystal Palace
+LOCATION:Portman Road
+DESCRIPTION:Ipswich Town v Crystal Palace - Portman Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fa4ae965152a562de85ebd9981075aaa@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Manchester City v Manchester United
+LOCATION:Etihad Stadium
+DESCRIPTION:Manchester City v Manchester United - Etihad Stadium - Premier
+  League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:08a0880b1ab981efd2cd23e75b568f80@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Newcastle United v Leeds United
+LOCATION:St James' Park\, Newcastle
+DESCRIPTION:Newcastle United v Leeds United - St James' Park\, Newcastle -
+  Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:73cdb32129623d7e2359067df883cdd3@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270320T150000Z
+DTEND:20270320T170000Z
+SUMMARY:Nottingham Forest v Aston Villa
+LOCATION:The City Ground
+DESCRIPTION:Nottingham Forest v Aston Villa - The City Ground - Premier Le
+ ague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7b64d5a8c6b30ccc11ba8fd37a04bc03@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Aston Villa v Brighton and Hove Albion
+LOCATION:Villa Park
+DESCRIPTION:Aston Villa v Brighton and Hove Albion - Villa Park - Premier 
+ League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b3731681a2cc152c8b370651042df0cb@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Bournemouth v Manchester City
+LOCATION:Vitality Stadium
+DESCRIPTION:Bournemouth v Manchester City - Vitality Stadium - Premier Lea
+ gue
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7987ee047338651eb84b9f24a81381f8@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Chelsea v Fulham
+LOCATION:Stamford Bridge
+DESCRIPTION:Chelsea v Fulham - Stamford Bridge - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ec6b1b8d4e26e670c91f368cfd83904f@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Coventry City v Arsenal
+LOCATION:The Coventry Building Society Arena
+DESCRIPTION:Coventry City v Arsenal - The Coventry Building Society Arena 
+ - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d6fbb5f4afc9802d7fd4f57bb70cc566@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Crystal Palace v Everton
+LOCATION:Selhurst Park
+DESCRIPTION:Crystal Palace v Everton - Selhurst Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0d0ac2623a28138ea5925b74a6721e26@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Leeds United v Nottingham Forest
+LOCATION:Elland Road
+DESCRIPTION:Leeds United v Nottingham Forest - Elland Road - Premier Leagu
+ e
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:50f1dfc2cc5d363f4c103a1c761b324e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Liverpool v Newcastle United
+LOCATION:Anfield
+DESCRIPTION:Liverpool v Newcastle United - Anfield - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b4dba0653b106c90713991099ce92dc6@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Manchester United v Hull City
+LOCATION:Old Trafford
+DESCRIPTION:Manchester United v Hull City - Old Trafford - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d2822cf66b386f4ba14ba1e150b70530@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Sunderland v Ipswich Town
+LOCATION:Stadium of Light
+DESCRIPTION:Sunderland v Ipswich Town - Stadium of Light - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a7b621491d8b2998313c86d3a9b6ad0d@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270410T140000Z
+DTEND:20270410T160000Z
+SUMMARY:Tottenham Hotspur v Brentford
+LOCATION:Tottenham Hotspur Stadium
+DESCRIPTION:Tottenham Hotspur v Brentford - Tottenham Hotspur Stadium - Pr
+ emier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:abd27d2492a9aa83c070ccbad5d4abe7@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Arsenal v Aston Villa
+LOCATION:Emirates Stadium
+DESCRIPTION:Arsenal v Aston Villa - Emirates Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:303d27140e929654782034b32f9b38b5@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Brentford v Leeds United
+LOCATION:Gtech Community Stadium
+DESCRIPTION:Brentford v Leeds United - Gtech Community Stadium - Premier L
+ eague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a00c009c6e63710dd9587659f266448e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Brighton and Hove Albion v Chelsea
+LOCATION:Amex Stadium
+DESCRIPTION:Brighton and Hove Albion v Chelsea - Amex Stadium - Premier Le
+ ague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:52cf9450225218b699a479d30ba5d17d@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Everton v Bournemouth
+LOCATION:Hill Dickinson Stadium
+DESCRIPTION:Everton v Bournemouth - Hill Dickinson Stadium - Premier Leagu
+ e
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e47087d243a50c6d6ea0ab0a6790a5c9@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Fulham v Sunderland
+LOCATION:Craven Cottage
+DESCRIPTION:Fulham v Sunderland - Craven Cottage - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:123924894267761ef3ebc5c230f58903@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Hull City v Coventry City
+LOCATION:MKM Stadium
+DESCRIPTION:Hull City v Coventry City - MKM Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:09240ff0d89e654f997206ffa494c7bc@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Ipswich Town v Manchester United
+LOCATION:Portman Road
+DESCRIPTION:Ipswich Town v Manchester United - Portman Road - Premier Leag
+ ue
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:529e602b6533dd9ed5538cb49baf27c6@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Manchester City v Crystal Palace
+LOCATION:Etihad Stadium
+DESCRIPTION:Manchester City v Crystal Palace - Etihad Stadium - Premier Le
+ ague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bd1dbdddc619d41edbc8e35c12f5eb72@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Newcastle United v Tottenham Hotspur
+LOCATION:St James' Park\, Newcastle
+DESCRIPTION:Newcastle United v Tottenham Hotspur - St James' Park\, Newcas
+ tle - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:df98de2202cc9df35ac4b0a74374ec4d@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270417T140000Z
+DTEND:20270417T160000Z
+SUMMARY:Nottingham Forest v Liverpool
+LOCATION:The City Ground
+DESCRIPTION:Nottingham Forest v Liverpool - The City Ground - Premier Leag
+ ue
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0ce2392a2e4aebc8efbd06856487a9ed@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Aston Villa v Coventry City
+LOCATION:Villa Park
+DESCRIPTION:Aston Villa v Coventry City - Villa Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:022f43a21c99d21a471f7b56faf39f2e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Bournemouth v Arsenal
+LOCATION:Vitality Stadium
+DESCRIPTION:Bournemouth v Arsenal - Vitality Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4b6056736cf6ab591f0e70c4a1edb5ff@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Brentford v Fulham
+LOCATION:Gtech Community Stadium
+DESCRIPTION:Brentford v Fulham - Gtech Community Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:73f71f739470ca43c3ff1c6618842665@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Chelsea v Manchester City
+LOCATION:Stamford Bridge
+DESCRIPTION:Chelsea v Manchester City - Stamford Bridge - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fd99a9be6fc5faf6f57e676b98885d9e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Everton v Brighton and Hove Albion
+LOCATION:Hill Dickinson Stadium
+DESCRIPTION:Everton v Brighton and Hove Albion - Hill Dickinson Stadium - 
+ Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e8aa1e0d90a21816d030ac020b8c437a@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Leeds United v Liverpool
+LOCATION:Elland Road
+DESCRIPTION:Leeds United v Liverpool - Elland Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:777b88eb82aedbaea51bccb00603f5ac@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Manchester United v Crystal Palace
+LOCATION:Old Trafford
+DESCRIPTION:Manchester United v Crystal Palace - Old Trafford - Premier Le
+ ague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9d234c4343f93d95058a2c518675f6a9@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Newcastle United v Ipswich Town
+LOCATION:St James' Park\, Newcastle
+DESCRIPTION:Newcastle United v Ipswich Town - St James' Park\, Newcastle -
+  Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:763879c53c38b9a53f14f18fc88f30ee@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Nottingham Forest v Sunderland
+LOCATION:The City Ground
+DESCRIPTION:Nottingham Forest v Sunderland - The City Ground - Premier Lea
+ gue
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2aa25f684a94725441d883092e70f12f@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270424T140000Z
+DTEND:20270424T160000Z
+SUMMARY:Tottenham Hotspur v Hull City
+LOCATION:Tottenham Hotspur Stadium
+DESCRIPTION:Tottenham Hotspur v Hull City - Tottenham Hotspur Stadium - Pr
+ emier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:81ede21f78214535518f43049cc379f2@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Arsenal v Tottenham Hotspur
+LOCATION:Emirates Stadium
+DESCRIPTION:Arsenal v Tottenham Hotspur - Emirates Stadium - Premier Leagu
+ e
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f1dda7ebd3b0af438eb80046cf70837e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Brighton and Hove Albion v Nottingham Forest
+LOCATION:Amex Stadium
+DESCRIPTION:Brighton and Hove Albion v Nottingham Forest - Amex Stadium - 
+ Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b554f2708bf3cebdbc826978cabb4d17@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Coventry City v Manchester United
+LOCATION:The Coventry Building Society Arena
+DESCRIPTION:Coventry City v Manchester United - The Coventry Building Soci
+ ety Arena - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5322b09a7e9ac1f821fc1233827d3586@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Crystal Palace v Aston Villa
+LOCATION:Selhurst Park
+DESCRIPTION:Crystal Palace v Aston Villa - Selhurst Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a9558e5551b99a096e8251962978d2a4@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Fulham v Everton
+LOCATION:Craven Cottage
+DESCRIPTION:Fulham v Everton - Craven Cottage - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:525fdf72b4a666c1621ae958054d7960@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Hull City v Bournemouth
+LOCATION:MKM Stadium
+DESCRIPTION:Hull City v Bournemouth - MKM Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c3e0e29aa0e956ee510d86780bafc18e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Ipswich Town v Leeds United
+LOCATION:Portman Road
+DESCRIPTION:Ipswich Town v Leeds United - Portman Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e21b2c0e7e74161b01f75f7d03fa7c63@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Liverpool v Chelsea
+LOCATION:Anfield
+DESCRIPTION:Liverpool v Chelsea - Anfield - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:88b77138f01f189449f3f99305f8312e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Manchester City v Brentford
+LOCATION:Etihad Stadium
+DESCRIPTION:Manchester City v Brentford - Etihad Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6587d831a1e081393bf7589489bb2eb6@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270501T140000Z
+DTEND:20270501T160000Z
+SUMMARY:Sunderland v Newcastle United
+LOCATION:Stadium of Light
+DESCRIPTION:Sunderland v Newcastle United - Stadium of Light - Premier Lea
+ gue
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:65777b89bbeb3408c9f9596aa7dbe70f@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Bournemouth v Manchester United
+LOCATION:Vitality Stadium
+DESCRIPTION:Bournemouth v Manchester United - Vitality Stadium - Premier L
+ eague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0a954b475fbf198572a32a18ed70caa6@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Brentford v Aston Villa
+LOCATION:Gtech Community Stadium
+DESCRIPTION:Brentford v Aston Villa - Gtech Community Stadium - Premier Le
+ ague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ec6ee2264a1d5c34b15d7e135ec81242@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Brighton and Hove Albion v Sunderland
+LOCATION:Amex Stadium
+DESCRIPTION:Brighton and Hove Albion v Sunderland - Amex Stadium - Premier
+  League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3454733f73e629f5bd9f049ac59df945@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Everton v Hull City
+LOCATION:Hill Dickinson Stadium
+DESCRIPTION:Everton v Hull City - Hill Dickinson Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:57d82447d23ba1165063587bf171b17a@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Fulham v Ipswich Town
+LOCATION:Craven Cottage
+DESCRIPTION:Fulham v Ipswich Town - Craven Cottage - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0a11debced6c4b268394293943eae2e6@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Leeds United v Arsenal
+LOCATION:Elland Road
+DESCRIPTION:Leeds United v Arsenal - Elland Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4945712d51ab9fe8bdf2652ff3053934@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Manchester City v Liverpool
+LOCATION:Etihad Stadium
+DESCRIPTION:Manchester City v Liverpool - Etihad Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f2e1586092168b4e8ce910afeb967246@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Newcastle United v Coventry City
+LOCATION:St James' Park\, Newcastle
+DESCRIPTION:Newcastle United v Coventry City - St James' Park\, Newcastle 
+ - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8cb1504a0eb7278d70fe076edd7ce0e9@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Nottingham Forest v Crystal Palace
+LOCATION:The City Ground
+DESCRIPTION:Nottingham Forest v Crystal Palace - The City Ground - Premier
+  League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:603e1eaf9ebaa6fe327bb3db54610fb7@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270508T140000Z
+DTEND:20270508T160000Z
+SUMMARY:Tottenham Hotspur v Chelsea
+LOCATION:Tottenham Hotspur Stadium
+DESCRIPTION:Tottenham Hotspur v Chelsea - Tottenham Hotspur Stadium - Prem
+ ier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:47e89040a837089ec0119ad8affc36a5@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Arsenal v Nottingham Forest
+LOCATION:Emirates Stadium
+DESCRIPTION:Arsenal v Nottingham Forest - Emirates Stadium - Premier Leagu
+ e
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:424b8e7d6e1e4914c5491935885bcc1e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Aston Villa v Newcastle United
+LOCATION:Villa Park
+DESCRIPTION:Aston Villa v Newcastle United - Villa Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f4ddc116430d1cc2f2a054d9ea6e9777@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Chelsea v Everton
+LOCATION:Stamford Bridge
+DESCRIPTION:Chelsea v Everton - Stamford Bridge - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3c364e7e58eeb1ffab4cb93c3022182f@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Coventry City v Tottenham Hotspur
+LOCATION:The Coventry Building Society Arena
+DESCRIPTION:Coventry City v Tottenham Hotspur - The Coventry Building Soci
+ ety Arena - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d2b55c40bf0c17439371e28a7b1a1b19@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Crystal Palace v Brighton and Hove Albion
+LOCATION:Selhurst Park
+DESCRIPTION:Crystal Palace v Brighton and Hove Albion - Selhurst Park - Pr
+ emier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:78d6f3f4069ecb96a72607e46f01bf8e@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Hull City v Fulham
+LOCATION:MKM Stadium
+DESCRIPTION:Hull City v Fulham - MKM Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c1430fb4aae6861971833edc596d8467@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Ipswich Town v Manchester City
+LOCATION:Portman Road
+DESCRIPTION:Ipswich Town v Manchester City - Portman Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0a65dd25da797a123e5ab2932a22c2fa@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Liverpool v Brentford
+LOCATION:Anfield
+DESCRIPTION:Liverpool v Brentford - Anfield - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:33f6eea030f3ed54956975b2f2d77cd0@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Manchester United v Leeds United
+LOCATION:Old Trafford
+DESCRIPTION:Manchester United v Leeds United - Old Trafford - Premier Leag
+ ue
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e6fa4da0947d94a91a9662d6aa4d68f6@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270515T140000Z
+DTEND:20270515T160000Z
+SUMMARY:Sunderland v Bournemouth
+LOCATION:Stadium of Light
+DESCRIPTION:Sunderland v Bournemouth - Stadium of Light - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20750c9649c7e986df5bdaafcf958904@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Bournemouth v Chelsea
+LOCATION:Vitality Stadium
+DESCRIPTION:Bournemouth v Chelsea - Vitality Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5312be9e6ba497225e80804a8b6aeee3@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Brentford v Hull City
+LOCATION:Gtech Community Stadium
+DESCRIPTION:Brentford v Hull City - Gtech Community Stadium - Premier Leag
+ ue
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:63f5c43446d1cb22525f9ecdfc685882@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Brighton and Hove Albion v Liverpool
+LOCATION:Amex Stadium
+DESCRIPTION:Brighton and Hove Albion v Liverpool - Amex Stadium - Premier 
+ League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:94daa9b111c992cd387997bb1334b70f@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Everton v Arsenal
+LOCATION:Hill Dickinson Stadium
+DESCRIPTION:Everton v Arsenal - Hill Dickinson Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9c3b833008db1e72112681147236606d@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Fulham v Coventry City
+LOCATION:Craven Cottage
+DESCRIPTION:Fulham v Coventry City - Craven Cottage - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:abc5e1170c3106e574215ecba03f7fa2@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Leeds United v Sunderland
+LOCATION:Elland Road
+DESCRIPTION:Leeds United v Sunderland - Elland Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6fe2a4c173dbf2037d135624d65de753@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Manchester City v Aston Villa
+LOCATION:Etihad Stadium
+DESCRIPTION:Manchester City v Aston Villa - Etihad Stadium - Premier Leagu
+ e
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c17b79e8f9fddf5f771b35490aa9070b@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Newcastle United v Crystal Palace
+LOCATION:St James' Park\, Newcastle
+DESCRIPTION:Newcastle United v Crystal Palace - St James' Park\, Newcastle
+  - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c5d0dfe2e5952701683a376004ee8501@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Nottingham Forest v Ipswich Town
+LOCATION:The City Ground
+DESCRIPTION:Nottingham Forest v Ipswich Town - The City Ground - Premier L
+ eague
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6e1efe3092ad251404bc57a863e3cc3f@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270523T140000Z
+DTEND:20270523T160000Z
+SUMMARY:Tottenham Hotspur v Manchester United
+LOCATION:Tottenham Hotspur Stadium
+DESCRIPTION:Tottenham Hotspur v Manchester United - Tottenham Hotspur Stad
+ ium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:24c87a1c8df14637488d05f2d3245053@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Arsenal v Brighton and Hove Albion
+LOCATION:Emirates Stadium
+DESCRIPTION:Arsenal v Brighton and Hove Albion - Emirates Stadium - Premie
+ r League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0402b73ed876e12a479655bfca7d66cc@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Aston Villa v Tottenham Hotspur
+LOCATION:Villa Park
+DESCRIPTION:Aston Villa v Tottenham Hotspur - Villa Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:12ee77a000ecebd8ec9ea6183efae3ee@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Chelsea v Brentford
+LOCATION:Stamford Bridge
+DESCRIPTION:Chelsea v Brentford - Stamford Bridge - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a3b6306bd456a249f1a4d3d3de3142b0@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Coventry City v Nottingham Forest
+LOCATION:The Coventry Building Society Arena
+DESCRIPTION:Coventry City v Nottingham Forest - The Coventry Building Soci
+ ety Arena - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c39c9a7e59b5efecde3d1beb3a8da8e5@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Crystal Palace v Leeds United
+LOCATION:Selhurst Park
+DESCRIPTION:Crystal Palace v Leeds United - Selhurst Park - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:50955eb8fc2f5242d17ef009ffe5a7dd@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Hull City v Newcastle United
+LOCATION:MKM Stadium
+DESCRIPTION:Hull City v Newcastle United - MKM Stadium - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c8c2415c675f27fb0d10c1cde36e9d14@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Ipswich Town v Everton
+LOCATION:Portman Road
+DESCRIPTION:Ipswich Town v Everton - Portman Road - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:264b5514141d790907092735b7793d45@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Liverpool v Bournemouth
+LOCATION:Anfield
+DESCRIPTION:Liverpool v Bournemouth - Anfield - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ed8f3699284be905aa1cc376b9fa2d5d@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Manchester United v Fulham
+LOCATION:Old Trafford
+DESCRIPTION:Manchester United v Fulham - Old Trafford - Premier League
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:1fdeaa81b27b1efc4f84f5ccc9e47614@skysports.com
+SEQUENCE:0
+DTSTAMP:20261211T100113Z
+DTSTART:20270530T150000Z
+DTEND:20270530T170000Z
+SUMMARY:Sunderland v Manchester City
+LOCATION:Stadium of Light
+DESCRIPTION:Sunderland v Manchester City - Stadium of Light - Premier Leag
+ ue
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
